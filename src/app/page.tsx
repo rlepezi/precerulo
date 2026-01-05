@@ -1,65 +1,171 @@
-import Image from "next/image";
+import fs from "fs";
+import path from "path";
+import { Button } from "@/components/Button";
+import { SectionTitle } from "@/components/SectionTitle";
 
-export default function Home() {
+type HomeContent = typeof import("../../content/home.json");
+
+async function getHomeContent(): Promise<HomeContent> {
+  const filePath = path.join(process.cwd(), "content", "home.json");
+  const file = await fs.promises.readFile(filePath, "utf8");
+  return JSON.parse(file);
+}
+
+export default async function Home() {
+  const home = await getHomeContent();
+
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+    <div className="space-y-16 pb-10 pt-4 sm:space-y-20 sm:pb-16 sm:pt-6">
+      {/* Hero */}
+      <section className="grid gap-10 md:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] md:items-center">
+        <div className="space-y-6">
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-emerald-600 dark:text-emerald-400">
+            Cerros de El Rulo, Millahue y Chillehue · Coinco, Chile
           </p>
+          <h1 className="text-balance text-3xl font-semibold tracking-tight text-foreground sm:text-4xl md:text-5xl">
+            {home.hero.title}
+          </h1>
+          <p className="max-w-xl text-base leading-7 text-muted-foreground sm:text-lg">
+            {home.hero.subtitle}
+          </p>
+          <div className="flex flex-wrap gap-3">
+            <Button href={home.hero.primaryCtaHref} size="lg">
+              {home.hero.primaryCta}
+            </Button>
+            <Button
+              href={home.hero.secondaryCtaHref}
+              variant="secondary"
+              size="lg"
+            >
+              {home.hero.secondaryCta}
+            </Button>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+
+        <div className="relative overflow-hidden rounded-3xl border border-emerald-100/60 bg-linear-to-b from-emerald-50/80 via-surface to-surface shadow-sm dark:border-emerald-900/60 dark:from-emerald-950/40">
+          <div className="aspect-4/3 w-full bg-[url('/images/hero-cerro.jpg')] bg-cover bg-center" />
+          <div className="absolute inset-0 bg-linear-to-t from-black/40 via-black/10 to-transparent mix-blend-multiply" />
+          <div className="pointer-events-none absolute inset-x-5 bottom-5 flex flex-col gap-1 text-sm text-emerald-50">
+            <span className="text-xs font-medium uppercase tracking-[0.18em] text-emerald-200">
+              {home.localities.title}
+            </span>
+            <p className="text-[13px] text-emerald-50/90">
+              {home.localities.items.map((item) => item.name).join(" · ")}
+            </p>
+          </div>
         </div>
-      </main>
+      </section>
+
+      {/* About */}
+      <section className="grid gap-10 md:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)] md:items-start">
+        <div className="space-y-6">
+          <SectionTitle title={home.about.title} subtitle={home.about.body} />
+          <div className="grid gap-6 rounded-2xl border border-emerald-100 bg-emerald-50/50 p-6 text-sm text-emerald-950 dark:border-emerald-900 dark:bg-emerald-950/40 dark:text-emerald-50 sm:grid-cols-2 sm:text-base">
+            <div>
+              <h3 className="mb-2 text-sm font-semibold uppercase tracking-[0.18em] text-emerald-700 dark:text-emerald-300">
+                Misión
+              </h3>
+              <p className="text-sm leading-6 text-emerald-900/90 dark:text-emerald-50/90">
+                {home.about.mission}
+              </p>
+            </div>
+            <div>
+              <h3 className="mb-2 text-sm font-semibold uppercase tracking-[0.18em] text-emerald-700 dark:text-emerald-300">
+                Visión
+              </h3>
+              <p className="text-sm leading-6 text-emerald-900/90 dark:text-emerald-50/90">
+                {home.about.vision}
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div className="space-y-4 rounded-2xl border border-emerald-100/70 bg-surface/80 p-6 shadow-sm backdrop-blur-sm dark:border-emerald-900/80 dark:bg-surface/40">
+          <SectionTitle
+            eyebrow="Cifras que nos mueven"
+            title={home.stats.title}
+            align="left"
+          />
+          <dl className="grid grid-cols-2 gap-4 text-sm sm:grid-cols-2">
+            {home.stats.items.map((item) => (
+              <div
+                key={item.label}
+                className="rounded-xl border border-emerald-100/80 bg-emerald-50/70 px-4 py-3 text-emerald-950 dark:border-emerald-900/70 dark:bg-emerald-950/30 dark:text-emerald-50"
+              >
+                <dt className="text-xs font-medium uppercase tracking-[0.16em] text-emerald-800/80 dark:text-emerald-200/80">
+                  {item.label}
+                </dt>
+                <dd className="mt-1 text-xl font-semibold tracking-tight">
+                  {item.value}
+                </dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+      </section>
+
+      {/* Importance */}
+      <section className="space-y-8">
+        <SectionTitle
+          eyebrow="Ecosistema esclerófilo"
+          title={home.importance.title}
+          subtitle="El cerro de El Rulo, Millahue y Chillehue es parte de un ecosistema único en el mundo, que resiste sequías y cambios de temperatura, pero que hoy está fuertemente amenazado."
+        />
+        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+          {home.importance.items.map((item) => (
+            <article
+              key={item.id}
+              className="flex flex-col gap-3 rounded-2xl border border-emerald-100 bg-surface p-5 text-sm shadow-sm transition hover:-translate-y-0.5 hover:shadow-md dark:border-emerald-900 dark:bg-surface/60"
+            >
+              <h3 className="text-sm font-semibold tracking-tight text-foreground">
+                {item.title}
+              </h3>
+              <p className="text-sm leading-6 text-muted-foreground">
+                {item.description}
+              </p>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      {/* Risk & Help */}
+      <section className="grid gap-10 md:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] md:items-start">
+        <div className="space-y-4 rounded-2xl border border-amber-100 bg-amber-50/70 p-6 text-sm text-amber-950 dark:border-amber-900 dark:bg-amber-950/40 dark:text-amber-50">
+          <SectionTitle
+            eyebrow="Qué está en riesgo"
+            title={home.risk.title}
+            subtitle={home.risk.body}
+          />
+        </div>
+
+        <div className="space-y-4 rounded-2xl border border-emerald-100 bg-emerald-50/70 p-6 dark:border-emerald-900 dark:bg-emerald-950/40">
+          <SectionTitle
+            eyebrow="Cómo puedes ayudar"
+            title={home.help.title}
+            align="left"
+          />
+          <ul className="grid gap-3 text-sm">
+            {home.help.items.map((item) => (
+              <li
+                key={item.title}
+                className="flex items-start justify-between gap-3 rounded-xl bg-surface/80 px-4 py-3 text-sm shadow-sm ring-1 ring-emerald-100/80 dark:bg-surface/40 dark:ring-emerald-900/70"
+              >
+                <div>
+                  <p className="text-sm font-medium text-foreground">
+                    {item.title}
+                  </p>
+                  <p className="mt-1 text-xs text-muted-foreground">
+                    {item.description}
+                  </p>
+                </div>
+                <Button href={item.href} variant="ghost" size="sm">
+                  Ir
+                </Button>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
     </div>
   );
 }

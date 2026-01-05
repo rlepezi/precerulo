@@ -1,0 +1,143 @@
+{
+  "hero": {
+    "title": "Los cerros de El Rulo, Millahue y Chillehue no se venden, se protegen",
+    "subtitle": "PRECERULO es una ONG comunitaria de Coinco, Chile, que trabaja por la protección y conservación de los cerros de El Rulo, Millahue, Chillehue y su ecosistema.",
+    "primaryCta": "Conoce el cerro",
+    "primaryCtaHref": "/ecosistema",
+    "secondaryCta": "Súmate a la causa",
+    "secondaryCtaHref": "/participa",
+    "backgroundImage": "/images/hero-cerro.jpg"
+  },
+  "about": {
+    "title": "Quiénes somos",
+    "body": "PRECERULO es una ONG (Organización No Gubernamental) comunitaria que nace desde las vecinas y vecinos de Millahue, El Rulo y Chillehue, en la comuna de Coinco, Región de O'Higgins. Como ONG sin fines de lucro, nuestro objetivo es resguardar los cerros de El Rulo, Millahue y Chillehue como un espacio vivo, comunitario y diverso, frente a procesos de expansión urbana que amenazan su equilibrio.",
+    "mission": "Como ONG, proteger el cerro de El Rulo, Millahue y Chillehue y su ecosistema esclerófilo mediante la educación ambiental, la organización comunitaria y la incidencia territorial.",
+    "vision": "Soñamos con cerros libres, donde la comunidad y la naturaleza sigan encontrándose por generaciones."
+  },
+  "localities": {
+    "title": "Tres localidades, un mismo cerro",
+    "items": [
+      {
+        "id": "millahue",
+        "name": "Millahue",
+        "description": "Zona rural con fuerte tradición campesina, rodeada de quebradas y esteros que nacen en los cerros de El Rulo, Millahue y Chillehue."
+      },
+      {
+        "id": "el-rulo",
+        "name": "El Rulo",
+        "description": "Sector que da nombre al cerro, con senderos, miradores naturales y vistas hacia el valle de Coinco."
+      },
+      {
+        "id": "chillegue",
+        "name": "Chillehue",
+        "description": "Localidad donde comunidad y cerro se encuentran en actividades cotidianas, caminatas y vida al aire libre."
+      }
+    ]
+  },
+  "importance": {
+    "title": "¿Por qué este cerro es importante?",
+    "items": [
+      {
+        "id": "biodiversidad",
+        "title": "Biodiversidad",
+        "description": "El cerro de El Rulo, Millahue y Chillehue alberga flora y fauna nativa del bosque esclerófilo, con especies que dependen de este ecosistema para sobrevivir.",
+        "icon": "leaf"
+      },
+      {
+        "id": "agua",
+        "title": "Agua y microclima",
+        "description": "Sus quebradas y vegetación regulan la temperatura y ayudan a infiltrar agua al suelo, recargando napas y protegiendo esteros.",
+        "icon": "water"
+      },
+      {
+        "id": "comunidad",
+        "title": "Espacio comunitario",
+        "description": "Es lugar de encuentro, caminatas, cabalgatas y actividades familiares que fortalecen los lazos entre vecinas y vecinos.",
+        "icon": "community"
+      },
+      {
+        "id": "patrimonio",
+        "title": "Patrimonio cultural",
+        "description": "En sus laderas se guarda la memoria campesina y las prácticas tradicionales que dan identidad al territorio.",
+        "icon": "heritage"
+      }
+    ]
+  },
+  "risk": {
+    "title": "Qué está en riesgo",
+    "body": "En los últimos años, el cerro de El Rulo, Millahue y Chillehue ha enfrentado un aumento en proyectos de loteo y construcción que fragmentan el territorio, presionan los ecosistemas y reducen los espacios comunitarios. Como ONG, buscamos dialogar y visibilizar otras formas de habitar el cerro, poniendo al centro el bien común, la protección del agua y el respeto por la historia local."
+  },
+  "help": {
+    "title": "Cómo puedes ayudar",
+    "items": [
+      {
+        "title": "Participa",
+        "description": "Súmate a reuniones, caminatas y actividades comunitarias para defender el cerro.",
+        "href": "/participa"
+      },
+      {
+        "title": "Dona",
+        "description": "Aporta recursos para materiales, estudios y acciones de educación ambiental.",
+        "href": "/donar"
+      },
+      {
+        "title": "Comparte",
+        "description": "Difunde información sobre el cerro y su importancia en tus redes sociales.",
+        "href": "/participa#redes"
+      },
+      {
+        "title": "Voluntariado",
+        "description": "Apoya con tus habilidades en comunicaciones, diseño, derecho, biología y más.",
+        "href": "/participa#voluntariado"
+      }
+    ]
+  },
+  "gallery": {
+    "title": "Un cerro vivo en imágenes",
+    "images": [
+      {
+        "src": "/images/cerro-sendero.jpg",
+        "alt": "Sendero entre vegetación nativa en los cerros de El Rulo, Millahue y Chillehue",
+        "category": "cerro"
+      },
+      {
+        "src": "/images/comunidad-caminata.jpg",
+        "alt": "Vecinas y vecinos caminando en grupo por el cerro",
+        "category": "comunidad"
+      },
+      {
+        "src": "/images/fauna-zorro.jpg",
+        "alt": "Zorro chileno observado a la distancia en el cerro",
+        "category": "fauna"
+      },
+      {
+        "src": "/images/flora-quillay.jpg",
+        "alt": "Detalle de hojas de quillay en el bosque esclerófilo",
+        "category": "flora"
+      }
+    ]
+  },
+  "stats": {
+    "title": "Cifras que nos mueven",
+    "items": [
+      {
+        "label": "Hectáreas en torno al cerro",
+        "value": "500+"
+      },
+      {
+        "label": "Especies nativas registradas",
+        "value": "80+"
+      },
+      {
+        "label": "Personas organizadas",
+        "value": "120+"
+      },
+      {
+        "label": "Años de historia comunitaria",
+        "value": "50+"
+      }
+    ]
+  }
+}
+
+

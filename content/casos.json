@@ -1,0 +1,36 @@
+[
+  {
+    "slug": "penco-cerro-chepe",
+    "title": "Penco y la protección del Cerro Chepe",
+    "location": "Penco, Región del Biobío",
+    "summary": "Organizaciones vecinales y ambientales lograron frenar proyectos que fragmentaban el cerro y avanzar hacia su reconocimiento como espacio de valor natural y cultural.",
+    "tags": ["participación ciudadana", "ordenamiento territorial"],
+    "readMorePath": "/casos/penco-cerro-chepe"
+  },
+  {
+    "slug": "valparaiso-cinturon-cerros",
+    "title": "Valparaíso y el cinturón de cerros como patrimonio",
+    "location": "Valparaíso, Región de Valparaíso",
+    "summary": "Experiencias de recuperación de quebradas y cerros urbanos que combinan senderos, educación ambiental y memoria comunitaria.",
+    "tags": ["memoria", "educación ambiental"],
+    "readMorePath": "/casos/valparaiso-cinturon-cerros"
+  },
+  {
+    "slug": "peñalolen-parque-natural",
+    "title": "Peñalolén y la creación de un parque natural",
+    "location": "Peñalolén, Región Metropolitana",
+    "summary": "Un trabajo conjunto entre municipio y organizaciones permitió delimitar áreas de protección y abrir senderos para el uso público responsable.",
+    "tags": ["política pública", "parques urbanos"],
+    "readMorePath": "/casos/penalolen-parque-natural"
+  },
+  {
+    "slug": "penco-parque-para-penco",
+    "title": "Parque Para Penco: conservación y uso comunitario",
+    "location": "Penco, Región del Biobío",
+    "summary": "La inauguración del parque es resultado de años de diálogo colaborativo entre la comunidad, empresa, municipio y CONAF, reconociendo el uso ancestral del territorio.",
+    "tags": ["conservación", "colaboración público-privada", "educación ambiental"],
+    "readMorePath": "/casos/penco-parque-para-penco"
+  }
+]
+
+

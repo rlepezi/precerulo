@@ -1,0 +1,786 @@
+{
+  "intro": {
+    "title": "Ecosistema del cerro de El Rulo, Millahue y Chillehue",
+    "summary": "Los cerros de El Rulo, Millahue y Chillehue forman parte del ecosistema esclerófilo de la zona central de Chile: un bosque adaptado a veranos secos y temperaturas extremas, pero muy sensible a la pérdida de suelo y vegetación.",
+    "whatIs": "El bosque esclerófilo se caracteriza por árboles y arbustos de hojas duras y perennes, capaces de resistir la falta de agua durante varios meses. Muchas de estas especies solo existen en Chile, por lo que proteger estos cerros es cuidar un patrimonio único en el mundo.",
+    "whyFragile": "Cuando se desmonta la vegetación para abrir caminos, loteos o construcciones, el suelo queda expuesto y se erosiona más rápido. Eso afecta el agua, la fauna y también la seguridad de las comunidades frente a incendios y remociones en masa."
+  },
+  "flora": {
+    "title": "Flora nativa",
+    "description": "En el cerro de El Rulo, Millahue y Chillehue encontramos especies propias del bosque esclerófilo. Aquí presentamos solo algunos ejemplos para comenzar a reconocerlas en terreno.",
+    "items": [
+      {
+        "id": "quillay",
+        "name": "Quillay",
+        "latinName": "Quillaja saponaria",
+        "category": "árbol",
+        "description": "Árbol siempreverde muy común en el bosque esclerófilo. Sus hojas son pequeñas y duras, y su corteza se ha usado tradicionalmente como jabón natural.",
+        "status": "nativo",
+        "images": [
+          {
+            "src": "/images/ecosistema/flora/quillay-1.jpg",
+            "alt": "Quillay en el bosque esclerófilo",
+            "caption": "Quillay en su hábitat natural"
+          },
+          {
+            "src": "/images/ecosistema/flora/quillay-2.jpg",
+            "alt": "Detalle de hojas de quillay",
+            "caption": "Hojas características del quillay"
+          },
+          {
+            "src": "/images/ecosistema/flora/quillay-3.jpg",
+            "alt": "Corteza de quillay",
+            "caption": "Corteza usada tradicionalmente"
+          }
+        ]
+      },
+      {
+        "id": "peumo",
+        "name": "Peumo",
+        "latinName": "Cryptocarya alba",
+        "category": "árbol",
+        "description": "Árbol de hojas brillantes y frutos rojos que alimentan a muchas aves. Prefiere zonas más húmedas, cercanas a quebradas y cursos de agua.",
+        "status": "nativo",
+        "images": [
+          {
+            "src": "/images/ecosistema/flora/peumo-1.jpg",
+            "alt": "Peumo en quebrada",
+            "caption": "Peumo cerca de cursos de agua"
+          },
+          {
+            "src": "/images/ecosistema/flora/peumo-2.jpg",
+            "alt": "Frutos rojos del peumo",
+            "caption": "Frutos que alimentan aves"
+          },
+          {
+            "src": "/images/ecosistema/flora/peumo-3.jpg",
+            "alt": "Hojas brillantes del peumo",
+            "caption": "Hojas características"
+          },
+          {
+            "src": "/images/ecosistema/flora/peumo-4.jpg",
+            "alt": "Peumo en el bosque",
+            "caption": "Peumo en su entorno"
+          }
+        ]
+      },
+      {
+        "id": "boldo",
+        "name": "Boldo",
+        "latinName": "Peumus boldus",
+        "category": "árbol/arbusto",
+        "description": "Especie muy conocida por sus usos medicinales. Sus hojas se utilizan en infusiones digestivas y forman parte de la cultura campesina local.",
+        "status": "nativo",
+        "images": [
+          {
+            "src": "/images/ecosistema/flora/boldo-1.jpg",
+            "alt": "Boldo en el bosque esclerófilo",
+            "caption": "Boldo en su hábitat natural"
+          },
+          {
+            "src": "/images/ecosistema/flora/boldo-2.jpg",
+            "alt": "Hojas de boldo",
+            "caption": "Hojas usadas en infusiones"
+          },
+          {
+            "src": "/images/ecosistema/flora/boldo-3.jpg",
+            "alt": "Boldo en el cerro",
+            "caption": "Boldo en el cerro"
+          },
+          {
+            "src": "/images/ecosistema/flora/boldo-4.jpg",
+            "alt": "Detalle de boldo",
+            "caption": "Detalle de la especie"
+          }
+        ]
+      },
+      {
+        "id": "litre",
+        "name": "Litre",
+        "latinName": "Lithraea caustica",
+        "category": "árbol",
+        "description": "Especie clave del bosque esclerófilo. Puede producir alergias al contacto, pero también entrega refugio y alimento a numerosos insectos y aves.",
+        "status": "nativo",
+        "images": [
+          {
+            "src": "/images/ecosistema/flora/litre-1.jpg",
+            "alt": "Litre en el bosque",
+            "caption": "Litre en el bosque esclerófilo"
+          },
+          {
+            "src": "/images/ecosistema/flora/litre-2.jpg",
+            "alt": "Hojas de litre",
+            "caption": "Hojas características"
+          },
+          {
+            "src": "/images/ecosistema/flora/litre-3.jpg",
+            "alt": "Litre con fauna",
+            "caption": "Refugio para insectos y aves"
+          },
+          {
+            "src": "/images/ecosistema/flora/litre-4.jpg",
+            "alt": "Litre en detalle",
+            "caption": "Especie clave del ecosistema"
+          },
+          {
+            "src": "/images/ecosistema/flora/litre-5.jpg",
+            "alt": "Litre en el cerro",
+            "caption": "Litre en el cerro"
+          }
+        ]
+      },
+      {
+        "id": "maiten",
+        "name": "Maitén",
+        "latinName": "Maytenus boaria",
+        "category": "árbol",
+        "description": "Árbol elegante y de sombra ligera. Importante para la retención de suelo y restauraciones ecológicas.",
+        "status": "nativo",
+        "images": [
+          {
+            "src": "/images/ecosistema/flora/maiten-1.jpg",
+            "alt": "Maitén en el bosque",
+            "caption": "Maitén en su hábitat"
+          },
+          {
+            "src": "/images/ecosistema/flora/maiten-2.jpg",
+            "alt": "Sombra del maitén",
+            "caption": "Sombra ligera característica"
+          },
+          {
+            "src": "/images/ecosistema/flora/maiten-3.jpg",
+            "alt": "Maitén en restauración",
+            "caption": "Importante para restauraciones"
+          }
+        ]
+      },
+      {
+        "id": "espino",
+        "name": "Espino",
+        "latinName": "Acacia caven",
+        "category": "Arbusto/Árbol",
+        "description": "Característico del secano interior. Proporciona alimento y refugio a aves granívoras y polinizadores.",
+        "status": "nativo",
+        "images": [
+          {
+            "src": "/images/ecosistema/flora/espino-1.jpg",
+            "alt": "Espino en el secano",
+            "caption": "Espino en el secano interior"
+          },
+          {
+            "src": "/images/ecosistema/flora/espino-2.jpg",
+            "alt": "Espino con aves",
+            "caption": "Refugio para aves"
+          },
+          {
+            "src": "/images/ecosistema/flora/espino-3.jpg",
+            "alt": "Flores de espino",
+            "caption": "Flores que atraen polinizadores"
+          },
+          {
+            "src": "/images/ecosistema/flora/espino-4.jpg",
+            "alt": "Espino en el cerro",
+            "caption": "Espino en el cerro"
+          }
+        ]
+      }
+    ]
+  },
+  "fauna": {
+    "title": "Fauna del cerro",
+    "description": "La fauna del cerro de El Rulo, Millahue y Chillehue depende directamente de la continuidad del bosque y la presencia de agua. Varias especies utilizan estos cerros como corredor biológico entre distintos sectores rurales.",
+    "items": [
+      {
+        "id": "zorro-chileno",
+        "name": "Zorro chileno",
+        "latinName": "Lycalopex griseus",
+        "category": "mamífero",
+        "description": "Carnívoro que se alimenta de roedores, aves pequeñas y frutos. Es un importante regulador de poblaciones en el ecosistema.",
+        "status": "nativo",
+        "images": [
+          {
+            "src": "/images/ecosistema/fauna/zorro-1.jpg",
+            "alt": "Zorro chileno en el cerro",
+            "caption": "Zorro observado en el cerro"
+          },
+          {
+            "src": "/images/ecosistema/fauna/zorro-2.jpg",
+            "alt": "Zorro en su hábitat",
+            "caption": "Hábitat natural del zorro"
+          },
+          {
+            "src": "/images/ecosistema/fauna/zorro-3.jpg",
+            "alt": "Zorro en el bosque esclerófilo",
+            "caption": "Zorro en el ecosistema"
+          },
+          {
+            "src": "/images/ecosistema/fauna/zorro-4.jpg",
+            "alt": "Zorro regulando poblaciones",
+            "caption": "Importante regulador ecológico"
+          },
+          {
+            "src": "/images/ecosistema/fauna/zorro-5.jpg",
+            "alt": "Zorro en actividad",
+            "caption": "Zorro en su actividad diaria"
+          }
+        ]
+      },
+      {
+        "id": "tordo",
+        "name": "Tordo",
+        "latinName": "Curaeus curaeus",
+        "category": "ave",
+        "description": "Ave de plumaje oscuro que suele andar en bandadas ruidosas. Se alimenta de insectos y semillas.",
+        "status": "nativo",
+        "images": [
+          {
+            "src": "/images/ecosistema/fauna/tordo-1.jpg",
+            "alt": "Tordo en bandada",
+            "caption": "Tordo en bandada"
+          },
+          {
+            "src": "/images/ecosistema/fauna/tordo-2.jpg",
+            "alt": "Tordo en el cerro",
+            "caption": "Tordo en el cerro"
+          },
+          {
+            "src": "/images/ecosistema/fauna/tordo-3.jpg",
+            "alt": "Tordo alimentándose",
+            "caption": "Alimentándose de semillas"
+          },
+          {
+            "src": "/images/ecosistema/fauna/tordo-4.jpg",
+            "alt": "Tordo en vuelo",
+            "caption": "Tordo en vuelo"
+          }
+        ]
+      },
+      {
+        "id": "loica",
+        "name": "Loica",
+        "latinName": "Leistes loyca",
+        "category": "ave",
+        "description": "Ave fácilmente reconocible por su pecho rojo intenso. Se asocia a praderas y bordes de cerros.",
+        "status": "nativo",
+        "images": [
+          {
+            "src": "/images/ecosistema/fauna/loica-1.jpg",
+            "alt": "Loica con pecho rojo",
+            "caption": "Loica con pecho rojo intenso"
+          },
+          {
+            "src": "/images/ecosistema/fauna/loica-2.jpg",
+            "alt": "Loica en pradera",
+            "caption": "Loica en pradera"
+          },
+          {
+            "src": "/images/ecosistema/fauna/loica-3.jpg",
+            "alt": "Loica en borde de cerro",
+            "caption": "Loica en borde de cerro"
+          },
+          {
+            "src": "/images/ecosistema/fauna/loica-4.jpg",
+            "alt": "Loica en detalle",
+            "caption": "Detalle de la loica"
+          },
+          {
+            "src": "/images/ecosistema/fauna/loica-5.jpg",
+            "alt": "Loica en el cerro",
+            "caption": "Loica en el cerro"
+          }
+        ]
+      },
+      {
+        "id": "culebra-olivacea",
+        "name": "Culebra olivácea",
+        "latinName": "Philodryas chamissonis",
+        "category": "reptil",
+        "description": "Reptil no venenoso que cumple un rol importante controlando poblaciones de pequeños mamíferos y anfibios.",
+        "status": "endémico",
+        "images": [
+          {
+            "src": "/images/ecosistema/fauna/culebra-1.jpg",
+            "alt": "Culebra olivácea",
+            "caption": "Culebra olivácea endémica"
+          },
+          {
+            "src": "/images/ecosistema/fauna/culebra-2.jpg",
+            "alt": "Culebra en el cerro",
+            "caption": "Culebra en el cerro"
+          },
+          {
+            "src": "/images/ecosistema/fauna/culebra-3.jpg",
+            "alt": "Culebra cazando",
+            "caption": "Control de poblaciones"
+          }
+        ]
+      },
+      {
+        "id": "quique",
+        "name": "Quique",
+        "latinName": "Galictis cuja",
+        "category": "mamífero",
+        "description": "Carnívoro pequeño que habita quebradas y zonas con matorral denso. Importante para el control de plagas pequeñas.",
+        "status": "nativo",
+        "images": [
+          {
+            "src": "/images/ecosistema/fauna/quique-1.jpg",
+            "alt": "Quique en quebrada",
+            "caption": "Quique en quebrada"
+          },
+          {
+            "src": "/images/ecosistema/fauna/quique-2.jpg",
+            "alt": "Quique en matorral",
+            "caption": "Quique en matorral denso"
+          },
+          {
+            "src": "/images/ecosistema/fauna/quique-3.jpg",
+            "alt": "Quique en el cerro",
+            "caption": "Quique en el cerro"
+          },
+          {
+            "src": "/images/ecosistema/fauna/quique-4.jpg",
+            "alt": "Quique cazando",
+            "caption": "Control de plagas"
+          }
+        ]
+      },
+      {
+        "id": "gato-montes",
+        "name": "Gato montes",
+        "latinName": "Leopardus colocolo",
+        "category": "mamífero",
+        "description": "Felino nativo de hábitos muy sigilosos. Su presencia indica buena salud del ecosistema.",
+        "status": "nativo / casi amenazado",
+        "images": [
+          {
+            "src": "/images/ecosistema/fauna/gato-montes-1.jpg",
+            "alt": "Gato montes",
+            "caption": "Gato montes casi amenazado"
+          },
+          {
+            "src": "/images/ecosistema/fauna/gato-montes-2.jpg",
+            "alt": "Gato montes en el cerro",
+            "caption": "Gato montes en el cerro"
+          },
+          {
+            "src": "/images/ecosistema/fauna/gato-montes-3.jpg",
+            "alt": "Gato montes sigiloso",
+            "caption": "Hábitos sigilosos"
+          },
+          {
+            "src": "/images/ecosistema/fauna/gato-montes-4.jpg",
+            "alt": "Gato montes indicador",
+            "caption": "Indicador de salud del ecosistema"
+          },
+          {
+            "src": "/images/ecosistema/fauna/gato-montes-5.jpg",
+            "alt": "Gato montes en hábitat",
+            "caption": "Gato montes en su hábitat"
+          },
+          {
+            "src": "/images/ecosistema/fauna/gato-montes-6.jpg",
+            "alt": "Gato montes en detalle",
+            "caption": "Detalle del gato montes"
+          }
+        ]
+      },
+      {
+        "id": "tenca",
+        "name": "Tenca",
+        "latinName": "Mimus thenca",
+        "category": "ave",
+        "description": "Una de las aves más características del Chile central. Controla plagas de insectos.",
+        "status": "endémica",
+        "images": [
+          {
+            "src": "/images/ecosistema/fauna/tenca-1.jpg",
+            "alt": "Tenca endémica",
+            "caption": "Tenca endémica de Chile"
+          },
+          {
+            "src": "/images/ecosistema/fauna/tenca-2.jpg",
+            "alt": "Tenca en el cerro",
+            "caption": "Tenca en el cerro"
+          },
+          {
+            "src": "/images/ecosistema/fauna/tenca-3.jpg",
+            "alt": "Tenca cazando insectos",
+            "caption": "Control de plagas de insectos"
+          },
+          {
+            "src": "/images/ecosistema/fauna/tenca-4.jpg",
+            "alt": "Tenca en detalle",
+            "caption": "Ave característica del Chile central"
+          }
+        ]
+      },
+      {
+        "id": "halcon-peregrino",
+        "name": "Halcón peregrino",
+        "latinName": "Falco peregrinus",
+        "category": "ave",
+        "description": "Ave de rapiña que usa los cerros como puntos de caza. Su presencia indica abundancia de presas.",
+        "status": "nativo",
+        "images": [
+          {
+            "src": "/images/ecosistema/fauna/halcon-1.jpg",
+            "alt": "Halcón peregrino",
+            "caption": "Halcón peregrino"
+          },
+          {
+            "src": "/images/ecosistema/fauna/halcon-2.jpg",
+            "alt": "Halcón en vuelo",
+            "caption": "Halcón en vuelo"
+          },
+          {
+            "src": "/images/ecosistema/fauna/halcon-3.jpg",
+            "alt": "Halcón cazando",
+            "caption": "Punto de caza en el cerro"
+          },
+          {
+            "src": "/images/ecosistema/fauna/halcon-4.jpg",
+            "alt": "Halcón en el cerro",
+            "caption": "Halcón en el cerro"
+          },
+          {
+            "src": "/images/ecosistema/fauna/halcon-5.jpg",
+            "alt": "Halcón indicador",
+            "caption": "Indicador de abundancia de presas"
+          }
+        ]
+      },
+      {
+        "id": "queltehue",
+        "name": "Queltehue",
+        "latinName": "Vanellus chilensis",
+        "category": "ave",
+        "description": "Ave muy conocida en los campos de la zona central por su llamado fuerte y su comportamiento territorial. Suele habitar praderas, potreros y bordes de cerros, donde se alimenta de insectos, lombrices y pequeños invertebrados.",
+        "status": "nativo",
+        "images": [
+          {
+            "src": "/images/ecosistema/fauna/queltehue-1.jpg",
+            "alt": "Queltehue en pradera",
+            "caption": "Queltehue en pradera"
+          },
+          {
+            "src": "/images/ecosistema/fauna/queltehue-2.jpg",
+            "alt": "Queltehue en borde de cerro",
+            "caption": "Queltehue en borde de cerro"
+          },
+          {
+            "src": "/images/ecosistema/fauna/queltehue-3.jpg",
+            "alt": "Queltehue llamando",
+            "caption": "Llamado fuerte característico"
+          },
+          {
+            "src": "/images/ecosistema/fauna/queltehue-4.jpg",
+            "alt": "Queltehue alimentándose",
+            "caption": "Alimentándose de insectos"
+          }
+        ]
+      },
+      {
+        "id": "carpinterito",
+        "name": "Carpinterito",
+        "latinName": "Veniliornis lignarius",
+        "category": "ave",
+        "description": "Es el carpintero más pequeño de Chile (18–19 cm). Habita zonas boscosas, faldeos, huertos y plantaciones. Se alimenta de gusanos, larvas e insectos, buscando en grietas o perforando troncos. En la zona central anida en octubre, excavando un agujero donde deposita 3 a 4 huevos.",
+        "status": "nativo",
+        "images": [
+          {
+            "src": "/images/ecosistema/fauna/carpinterito-1.jpg",
+            "alt": "Carpinterito",
+            "caption": "Carpintero más pequeño de Chile"
+          },
+          {
+            "src": "/images/ecosistema/fauna/carpinterito-2.jpg",
+            "alt": "Carpinterito perforando",
+            "caption": "Perforando troncos"
+          },
+          {
+            "src": "/images/ecosistema/fauna/carpinterito-3.jpg",
+            "alt": "Carpinterito en el bosque",
+            "caption": "Carpinterito en zona boscosa"
+          },
+          {
+            "src": "/images/ecosistema/fauna/carpinterito-4.jpg",
+            "alt": "Carpinterito anidando",
+            "caption": "Anidando en octubre"
+          },
+          {
+            "src": "/images/ecosistema/fauna/carpinterito-5.jpg",
+            "alt": "Carpinterito en detalle",
+            "caption": "Detalle del carpinterito"
+          }
+        ]
+      }
+    ]
+  },
+  "insectos": {
+    "title": "Insectos del cerro",
+    "description": "Los insectos cumplen un rol esencial en el ecosistema esclerófilo del cerro de El Rulo, Millahue y Chillehue. Participan en la polinización, la descomposición de materia orgánica y el control natural de plagas, además de servir como alimento para aves, reptiles y pequeños mamíferos.",
+    "items": [
+      {
+        "id": "abeja-nativa",
+        "name": "Abeja nativa",
+        "latinName": "Colletes spp.",
+        "category": "insecto",
+        "description": "Una de las abejas nativas más presentes en el bosque esclerófilo. No es agresiva y juega un rol clave en la polinización de plantas como el quillay, boldo y litre.",
+        "status": "nativo",
+        "images": [
+          {
+            "src": "/images/ecosistema/insectos/abeja-1.jpg",
+            "alt": "Abeja nativa polinizando",
+            "caption": "Abeja nativa en acción"
+          },
+          {
+            "src": "/images/ecosistema/insectos/abeja-2.jpg",
+            "alt": "Abeja en flor de quillay",
+            "caption": "Polinizando quillay"
+          },
+          {
+            "src": "/images/ecosistema/insectos/abeja-3.jpg",
+            "alt": "Abeja nativa en el bosque",
+            "caption": "Abeja en su hábitat"
+          },
+          {
+            "src": "/images/ecosistema/insectos/abeja-4.jpg",
+            "alt": "Abeja polinizando boldo",
+            "caption": "Polinizando boldo"
+          },
+          {
+            "src": "/images/ecosistema/insectos/abeja-5.jpg",
+            "alt": "Abeja nativa en detalle",
+            "caption": "Detalle de abeja nativa"
+          },
+          {
+            "src": "/images/ecosistema/insectos/abeja-6.jpg",
+            "alt": "Abeja en el ecosistema",
+            "caption": "Rol clave en el ecosistema"
+          }
+        ]
+      },
+      {
+        "id": "mariposa-chagual",
+        "name": "Mariposa del chagual",
+        "latinName": "Castnia eudesmia",
+        "category": "insecto",
+        "description": "Una mariposa grande y llamativa, endémica de Chile. Sus larvas dependen casi exclusivamente del chagual (Puya spp.), por lo que su presencia indica buen estado del ecosistema.",
+        "status": "endémico",
+        "images": [
+          {
+            "src": "/images/ecosistema/insectos/mariposa-chagual-1.jpg",
+            "alt": "Mariposa del chagual",
+            "caption": "Mariposa endémica de Chile"
+          },
+          {
+            "src": "/images/ecosistema/insectos/mariposa-chagual-2.jpg",
+            "alt": "Mariposa en chagual",
+            "caption": "Mariposa en chagual"
+          },
+          {
+            "src": "/images/ecosistema/insectos/mariposa-chagual-3.jpg",
+            "alt": "Larva en chagual",
+            "caption": "Larvas dependen del chagual"
+          },
+          {
+            "src": "/images/ecosistema/insectos/mariposa-chagual-4.jpg",
+            "alt": "Mariposa indicador",
+            "caption": "Indicador de buen estado del ecosistema"
+          },
+          {
+            "src": "/images/ecosistema/insectos/mariposa-chagual-5.jpg",
+            "alt": "Mariposa en vuelo",
+            "caption": "Mariposa en vuelo"
+          }
+        ]
+      },
+      {
+        "id": "pololo-verde",
+        "name": "Pololo verde",
+        "latinName": "Astylus trifasciatus",
+        "category": "insecto",
+        "description": "Escarabajo común en primavera y verano. Se alimenta de polen y cumple un rol en la polinización.",
+        "status": "nativo",
+        "images": [
+          {
+            "src": "/images/ecosistema/insectos/pololo-verde-1.jpg",
+            "alt": "Pololo verde",
+            "caption": "Pololo verde en primavera"
+          },
+          {
+            "src": "/images/ecosistema/insectos/pololo-verde-2.jpg",
+            "alt": "Pololo en flor",
+            "caption": "Pololo alimentándose de polen"
+          },
+          {
+            "src": "/images/ecosistema/insectos/pololo-verde-3.jpg",
+            "alt": "Pololo polinizando",
+            "caption": "Rol en la polinización"
+          },
+          {
+            "src": "/images/ecosistema/insectos/pololo-verde-4.jpg",
+            "alt": "Pololo en detalle",
+            "caption": "Detalle del pololo verde"
+          }
+        ]
+      },
+      {
+        "id": "chinita-siete-puntos",
+        "name": "Chinita de siete puntos",
+        "latinName": "Coccinella septempunctata",
+        "category": "insecto",
+        "description": "Aunque es de origen europeo, está ampliamente distribuida en Chile y cumple un rol útil controlando pulgones. Es frecuente en áreas cercanas a cultivos y matorrales.",
+        "status": "introducido",
+        "images": [
+          {
+            "src": "/images/ecosistema/insectos/chinita-1.jpg",
+            "alt": "Chinita de siete puntos",
+            "caption": "Chinita de siete puntos"
+          },
+          {
+            "src": "/images/ecosistema/insectos/chinita-2.jpg",
+            "alt": "Chinita controlando pulgones",
+            "caption": "Control de pulgones"
+          },
+          {
+            "src": "/images/ecosistema/insectos/chinita-3.jpg",
+            "alt": "Chinita en matorral",
+            "caption": "Chinita en matorral"
+          },
+          {
+            "src": "/images/ecosistema/insectos/chinita-4.jpg",
+            "alt": "Chinita en detalle",
+            "caption": "Detalle de la chinita"
+          }
+        ]
+      },
+      {
+        "id": "escarabajo-negro-terrestre",
+        "name": "Escarabajo negro terrestre",
+        "latinName": "Migadops spp.",
+        "category": "insecto",
+        "description": "Escarabajo corredor que habita bajo piedras y troncos. Es un depredador natural de larvas y pequeños invertebrados del suelo.",
+        "status": "nativo",
+        "images": [
+          {
+            "src": "/images/ecosistema/insectos/escarabajo-negro-1.jpg",
+            "alt": "Escarabajo negro terrestre",
+            "caption": "Escarabajo negro terrestre"
+          },
+          {
+            "src": "/images/ecosistema/insectos/escarabajo-negro-2.jpg",
+            "alt": "Escarabajo bajo piedra",
+            "caption": "Habita bajo piedras"
+          },
+          {
+            "src": "/images/ecosistema/insectos/escarabajo-negro-3.jpg",
+            "alt": "Escarabajo depredador",
+            "caption": "Depredador natural"
+          },
+          {
+            "src": "/images/ecosistema/insectos/escarabajo-negro-4.jpg",
+            "alt": "Escarabajo en el suelo",
+            "caption": "Escarabajo en el suelo"
+          },
+          {
+            "src": "/images/ecosistema/insectos/escarabajo-negro-5.jpg",
+            "alt": "Escarabajo en detalle",
+            "caption": "Detalle del escarabajo"
+          }
+        ]
+      },
+      {
+        "id": "hormiga-colorada",
+        "name": "Hormiga colorada",
+        "latinName": "Solenopsis gayi",
+        "category": "insecto",
+        "description": "Es una de las hormigas nativas más comunes de la zona central. Participa en la aireación del suelo y en la dispersión de semillas.",
+        "status": "nativo",
+        "images": [
+          {
+            "src": "/images/ecosistema/insectos/hormiga-1.jpg",
+            "alt": "Hormiga colorada",
+            "caption": "Hormiga colorada nativa"
+          },
+          {
+            "src": "/images/ecosistema/insectos/hormiga-2.jpg",
+            "alt": "Hormiga en el suelo",
+            "caption": "Aireación del suelo"
+          },
+          {
+            "src": "/images/ecosistema/insectos/hormiga-3.jpg",
+            "alt": "Hormiga dispersando semillas",
+            "caption": "Dispersión de semillas"
+          },
+          {
+            "src": "/images/ecosistema/insectos/hormiga-4.jpg",
+            "alt": "Hormiga en colonia",
+            "caption": "Hormiga en colonia"
+          }
+        ]
+      },
+      {
+        "id": "tijereta",
+        "name": "Tijereta",
+        "latinName": "Forficula auricularia",
+        "category": "insecto",
+        "description": "Insecto de hábitos nocturnos que utiliza sus pinzas traseras para defensa. Es omnívora y se encuentra en hojarasca y zonas húmedas.",
+        "status": "introducido",
+        "images": [
+          {
+            "src": "/images/ecosistema/insectos/tijereta-1.jpg",
+            "alt": "Tijereta",
+            "caption": "Tijereta con pinzas"
+          },
+          {
+            "src": "/images/ecosistema/insectos/tijereta-2.jpg",
+            "alt": "Tijereta en hojarasca",
+            "caption": "Tijereta en hojarasca"
+          },
+          {
+            "src": "/images/ecosistema/insectos/tijereta-3.jpg",
+            "alt": "Tijereta en zona húmeda",
+            "caption": "Tijereta en zona húmeda"
+          },
+          {
+            "src": "/images/ecosistema/insectos/tijereta-4.jpg",
+            "alt": "Tijereta en detalle",
+            "caption": "Detalle de la tijereta"
+          }
+        ]
+      },
+      {
+        "id": "polilla-blanca",
+        "name": "Polilla blanca del espino",
+        "latinName": "Leucania spp.",
+        "category": "insecto",
+        "description": "Pequeña polilla frecuente en el bosque esclerófilo. Sus larvas se alimentan de hojas de espino, quillay y otras especies nativas.",
+        "status": "nativo",
+        "images": [
+          {
+            "src": "/images/ecosistema/insectos/polilla-1.jpg",
+            "alt": "Polilla blanca del espino",
+            "caption": "Polilla blanca del espino"
+          },
+          {
+            "src": "/images/ecosistema/insectos/polilla-2.jpg",
+            "alt": "Polilla en espino",
+            "caption": "Polilla en espino"
+          },
+          {
+            "src": "/images/ecosistema/insectos/polilla-3.jpg",
+            "alt": "Larva de polilla",
+            "caption": "Larvas en hojas nativas"
+          },
+          {
+            "src": "/images/ecosistema/insectos/polilla-4.jpg",
+            "alt": "Polilla en el bosque",
+            "caption": "Polilla en el bosque esclerófilo"
+          }
+        ]
+      }
+    ]
+  }
+}

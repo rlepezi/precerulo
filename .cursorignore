@@ -1,0 +1,17 @@
+# Next.js build output
+.next/
+
+# Dependencies
+node_modules/
+
+# Build outputs
+out/
+build/
+dist/
+
+# Environment files
+.env*
+
+# Logs
+*.log
+

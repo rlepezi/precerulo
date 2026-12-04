@@ -1,0 +1,362 @@
+{
+  "eyebrow": "Calendario ambiental PRECERULO",
+  "months": [
+    {
+      "name": "Enero",
+      "theme": "Educación y conciencia ambiental",
+      "subtitle": "Aprender a cuidar",
+      "highlight": "Las nuevas generaciones también tienen que aprender a cuidar nuestro cerro.",
+      "events": [
+        {
+          "day": 26,
+          "name": "Día Mundial de la Educación Ambiental",
+          "text": "Cuidar la naturaleza también se aprende. Invitamos a familias y colegios a conocer el cerro con nosotros."
+        },
+        {
+          "day": 28,
+          "name": "Día Mundial por la Reducción de CO₂",
+          "text": "Los árboles y matorrales del cerro capturan carbono y nos ayudan a enfrentar el cambio climático."
+        }
+      ]
+    },
+    {
+      "name": "Febrero",
+      "theme": "Humedales y vida silvestre",
+      "subtitle": "Proteger los ecosistemas",
+      "highlight": "El agua da vida. Protejamos cada espacio natural donde nace, circula y se conserva.",
+      "events": [
+        {
+          "day": 2,
+          "name": "Día Mundial de los Humedales",
+          "text": "Las quebradas y vertientes del cerro son pequeños humedales donde viven el sapo de rulo y la rana chilena."
+        },
+        {
+          "day": 19,
+          "name": "Día Mundial de las Ballenas",
+          "text": "Toda la biodiversidad está conectada, desde el mar hasta nuestros cerros."
+        }
+      ]
+    },
+    {
+      "name": "Marzo",
+      "theme": "Naturaleza, bosques y agua",
+      "subtitle": "Nuestro patrimonio natural",
+      "highlight": "Un bosque no es solamente un conjunto de árboles. Es el hogar de miles de formas de vida.",
+      "events": [
+        {
+          "day": 1,
+          "name": "Día Internacional de los Recicladores de Base",
+          "text": "Reconocemos a quienes recuperan y reciclan lo que otros desechan."
+        },
+        {
+          "day": 3,
+          "name": "Día Mundial de la Vida Silvestre",
+          "text": "Zorros, búhos, iguanas, picaflores: conoce a los animales que viven en el cerro."
+        },
+        {
+          "day": 5,
+          "name": "Día Mundial de la Eficiencia Energética",
+          "text": "Ahorrar energía también es cuidar los recursos naturales."
+        },
+        {
+          "day": 21,
+          "name": "Día Internacional de los Bosques",
+          "text": "Espinos, quillayes, peumos, boldos y litres forman el bosque esclerófilo del cerro."
+        },
+        {
+          "day": 21,
+          "name": "Día Mundial de los Glaciares",
+          "text": "Los glaciares son reservas de agua que dependen de un clima estable."
+        },
+        {
+          "day": 22,
+          "name": "Día Mundial del Agua",
+          "text": "Las quebradas del cerro infiltran agua de lluvia y recargan las napas de las que dependemos."
+        },
+        {
+          "day": 26,
+          "name": "Día Mundial del Clima",
+          "text": "Sequías y olas de calor ponen a prueba a la vegetación nativa, que está adaptada a resistir."
+        },
+        {
+          "day": 28,
+          "name": "La Hora del Planeta",
+          "text": "Apaga las luces una hora junto a millones de personas en el mundo.",
+          "rule": "last-sat"
+        }
+      ]
+    },
+    {
+      "name": "Abril",
+      "theme": "Nuestro planeta",
+      "subtitle": "Un planeta que debemos proteger",
+      "highlight": "No tenemos otro planeta. Cuidar nuestro entorno comienza en el lugar donde vivimos.",
+      "events": [
+        {
+          "day": 22,
+          "name": "Día Internacional de la Madre Tierra",
+          "text": "Cuidar el planeta empieza por el cerro que tenemos frente a la casa."
+        },
+        {
+          "day": 25,
+          "name": "Día Mundial de los Pingüinos",
+          "text": "Chile alberga una enorme diversidad de fauna que vale la pena proteger."
+        }
+      ]
+    },
+    {
+      "name": "Mayo",
+      "theme": "Abejas, polinizadores y biodiversidad",
+      "subtitle": "La vida que muchas veces no vemos",
+      "highlight": "Pequeños habitantes, grandes trabajos: los polinizadores de nuestro cerro.",
+      "events": [
+        {
+          "day": 9,
+          "name": "Día Mundial de las Aves Migratorias",
+          "text": "El picaflor gigante y la golondrina chilena viajan cada año y vuelven al cerro.",
+          "rule": "second-sat"
+        },
+        {
+          "day": 17,
+          "name": "Día Mundial del Reciclaje",
+          "text": "Si vas al cerro, trae de vuelta toda tu basura."
+        },
+        {
+          "day": 20,
+          "name": "Día Mundial de las Abejas",
+          "text": "Las abejas nativas y otros polinizadores hacen posible que el cerro florezca."
+        },
+        {
+          "day": 22,
+          "name": "Día Internacional de la Diversidad Biológica",
+          "text": "En el cerro hemos registrado decenas de especies nativas, muchas de ellas únicas de Chile."
+        }
+      ]
+    },
+    {
+      "name": "Junio",
+      "theme": "Mes del medio ambiente y los árboles",
+      "subtitle": "Proteger nuestros bosques",
+      "highlight": "Cada árbol es un refugio de vida. Protejamos los árboles de nuestro cerro.",
+      "events": [
+        {
+          "day": 3,
+          "name": "Día Mundial de la Bicicleta",
+          "text": "Los senderos del cerro son parte de la vida de ciclistas y deportistas de Coinco."
+        },
+        {
+          "day": 5,
+          "name": "Día Mundial del Medio Ambiente",
+          "text": "El cerro es nuestro patrimonio natural más cercano."
+        },
+        {
+          "day": 8,
+          "name": "Día Mundial de los Océanos",
+          "text": "Todos los ecosistemas están conectados, del cerro al mar."
+        },
+        {
+          "day": 16,
+          "name": "Día Mundial de las Tortugas Marinas",
+          "text": "La conservación de la fauna es una tarea compartida."
+        },
+        {
+          "day": 17,
+          "name": "Día de Lucha contra la Desertificación y la Sequía",
+          "text": "Sin vegetación, el suelo se seca y se erosiona. Proteger el bosque es proteger el agua."
+        },
+        {
+          "day": 19,
+          "name": "Día Mundial de los Albatros",
+          "text": "Las aves nos muestran la salud de los ecosistemas."
+        },
+        {
+          "day": 21,
+          "name": "Día del Sol",
+          "text": "La luz del sol mueve toda la vida del cerro."
+        },
+        {
+          "day": 28,
+          "name": "Día Mundial del Árbol",
+          "text": "Celebramos al quillay, el peumo, el boldo, el espino, el maitén y el litre."
+        }
+      ]
+    },
+    {
+      "name": "Julio",
+      "theme": "Suelos y protección de la fauna",
+      "subtitle": "Cuidar la tierra que nos sostiene",
+      "highlight": "El suelo no es solamente tierra: es un ecosistema lleno de vida.",
+      "events": [
+        {
+          "day": 3,
+          "name": "Día Internacional sin Bolsas Plásticas",
+          "text": "Visita el cerro sin plásticos desechables."
+        },
+        {
+          "day": 7,
+          "name": "Día de la Conservación del Suelo",
+          "text": "La cubierta vegetal evita que la lluvia arrastre el suelo de las laderas."
+        },
+        {
+          "day": 7,
+          "name": "Día del Cóndor Andino",
+          "text": "Las aves carroñeras como el cóndor y los jotes mantienen limpio el campo."
+        },
+        {
+          "day": 31,
+          "name": "Día Internacional del Guardaparques",
+          "text": "Gracias a quienes protegen las áreas naturales."
+        }
+      ]
+    },
+    {
+      "name": "Agosto",
+      "theme": "Fauna y parques naturales",
+      "subtitle": "Proteger a nuestros animales",
+      "highlight": "La naturaleza no necesita que la transformemos. Necesita que aprendamos a respetarla.",
+      "events": [
+        {
+          "day": 5,
+          "name": "Día Internacional del Huemul",
+          "text": "El huemul nos recuerda lo que podemos perder si no protegemos los ecosistemas."
+        },
+        {
+          "day": 24,
+          "name": "Día Internacional de los Parques Nacionales",
+          "text": "Conservar espacios naturales es una decisión para las próximas generaciones."
+        },
+        {
+          "day": 27,
+          "name": "Día Internacional de los Lagos",
+          "text": "El agua dulce es frágil y valiosa."
+        }
+      ]
+    },
+    {
+      "name": "Septiembre",
+      "theme": "Aire limpio y protección ambiental",
+      "subtitle": "Disfrutar responsablemente",
+      "highlight": "Disfrutar de la naturaleza también significa dejarla tal como la encontramos.",
+      "events": [
+        {
+          "day": 6,
+          "name": "Día Mundial de las Aves Playeras",
+          "text": "Las aves son indicadoras de la salud de un ecosistema."
+        },
+        {
+          "day": 16,
+          "name": "Día de la Preservación de la Capa de Ozono",
+          "text": "Cuidar la atmósfera es cuidar la vida."
+        },
+        {
+          "day": 22,
+          "name": "Día Mundial sin Automóvil",
+          "text": "Recorre el cerro a pie: sin motos ni vehículos fuera del camino."
+        },
+        {
+          "day": 29,
+          "name": "Día contra la Pérdida y el Desperdicio de Alimentos",
+          "text": "En paseos y fondas, comparte y no desperdicies."
+        },
+        {
+          "day": 30,
+          "name": "Día Nacional del Guardaparque",
+          "text": "Reconocemos a quienes cuidan nuestro patrimonio natural."
+        }
+      ]
+    },
+    {
+      "name": "Octubre",
+      "theme": "Naturaleza y animales",
+      "subtitle": "Convivir con la naturaleza",
+      "highlight": "Cada animal, cada planta y cada árbol cumple una función. Todos somos parte de un mismo ecosistema.",
+      "events": [
+        {
+          "day": 2,
+          "name": "Día Nacional del Medio Ambiente",
+          "text": "Conoce el trabajo de PRECERULO por el cerro."
+        },
+        {
+          "day": 4,
+          "name": "Día Mundial de los Animales",
+          "text": "El zorro culpeo, el pequén, la turca y la iguana chilena son nuestros vecinos."
+        },
+        {
+          "day": 5,
+          "name": "Día Mundial del Hábitat",
+          "text": "El cerro es el hogar de la fauna: sin hábitat no hay animales.",
+          "rule": "first-mon"
+        },
+        {
+          "day": 16,
+          "name": "Día Mundial de la Alimentación",
+          "text": "Biodiversidad, suelo sano y agua limpia hacen posible nuestros alimentos."
+        },
+        {
+          "day": 18,
+          "name": "Día de Protección de la Naturaleza",
+          "text": "Súmate a la protección del cerro."
+        },
+        {
+          "day": 18,
+          "name": "Día del Forjador Ambiental",
+          "text": "Gracias a cada persona que trabaja por el medio ambiente."
+        },
+        {
+          "day": 24,
+          "name": "Día Internacional contra el Cambio Climático",
+          "text": "Un bosque sano es nuestra mejor defensa frente al calor y la sequía."
+        }
+      ]
+    },
+    {
+      "name": "Noviembre",
+      "theme": "Fauna chilena y áreas protegidas",
+      "subtitle": "Nuestra riqueza natural",
+      "highlight": "Chile tiene una naturaleza extraordinaria. Conozcamos y valoremos la que tenemos a nuestro alrededor.",
+      "events": [
+        {
+          "day": 7,
+          "name": "Día de la Fauna Chilena",
+          "text": "Muchas especies del cerro, como la turca o el sapo de rulo, solo existen en Chile.",
+          "rule": "first-sat"
+        },
+        {
+          "day": 14,
+          "name": "Día Nacional de las Áreas Protegidas",
+          "text": "Conservar ecosistemas es conservar nuestra calidad de vida.",
+          "rule": "second-sat"
+        },
+        {
+          "day": 27,
+          "name": "Día Mundial sin Compras",
+          "text": "Consumir menos también es cuidar la naturaleza.",
+          "rule": "last-fri"
+        }
+      ]
+    },
+    {
+      "name": "Diciembre",
+      "theme": "Suelos y montañas",
+      "subtitle": "Cuidar hoy para las futuras generaciones",
+      "highlight": "El cerro es parte de nuestra identidad. Cuidarlo hoy es un regalo para quienes vienen.",
+      "events": [
+        {
+          "day": 5,
+          "name": "Día Mundial del Suelo",
+          "text": "Raíces y vegetación sostienen el suelo y evitan la erosión de las laderas."
+        },
+        {
+          "day": 11,
+          "name": "Día Internacional de las Montañas",
+          "text": "El cerro es nuestra montaña: paisaje, agua, fauna e historia de Coinco."
+        },
+        {
+          "day": 12,
+          "name": "Aniversario del Acuerdo de París",
+          "text": "La acción climática también es local."
+        }
+      ]
+    }
+  ]
+}

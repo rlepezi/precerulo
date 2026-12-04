@@ -2,6 +2,7 @@ import fs from "fs";
 import path from "path";
 import { Button } from "@/components/Button";
 import { SectionTitle } from "@/components/SectionTitle";
+import { CalendarioAmbiental } from "@/components/CalendarioAmbiental";
 
 type HomeContent = typeof import("../../content/home.json");
 
@@ -115,6 +116,9 @@ export default async function Home() {
           </Button>
         </div>
       </section>
+
+      {/* Calendario ambiental (mes en curso) */}
+      <CalendarioAmbiental initialMonth={new Date().getMonth()} initialYear={new Date().getFullYear()} />
 
       {/* About */}
       <section className="space-y-6">

@@ -1,0 +1,614 @@
+{
+  "intro": {
+    "eyebrow": "Biodiversidad del cerro",
+    "title": "Catálogo de especies, sitios y amenazas",
+    "subtitle": "Registro comunitario de la flora, la fauna, los lugares con historia y los peligros que enfrenta el cerro de El Rulo, Millahue y Chillehue. Lo construimos con lo que vecinas y vecinos observan en sus recorridos."
+  },
+  "groups": [
+    {
+      "id": "flora-arboles",
+      "section": "Flora nativa",
+      "title": "Árboles y arbustos del bosque esclerófilo",
+      "tone": "emerald",
+      "items": [
+        {
+          "name": "Bollén (boyén)",
+          "latinName": "Kageneckia oblonga",
+          "origin": "Endémica de Chile",
+          "description": "Árbol pequeño siempreverde de hojas dentadas y muy amargas. Sus frutos secos en forma de estrella permanecen en las ramas."
+        },
+        {
+          "name": "Espino",
+          "latinName": "Vachellia caven (Acacia caven)",
+          "origin": "Nativa",
+          "description": "Árbol espinoso que florece a fines del invierno con pompones amarillos y fragantes. Enriquece el suelo con nitrógeno y da sombra al ganado.",
+          "conservation": "Preocupación menor"
+        },
+        {
+          "name": "Peumo",
+          "latinName": "Cryptocarya alba",
+          "origin": "Endémica de Chile",
+          "description": "Árbol de quebradas y laderas de sombra, de hojas aromáticas. Sus frutos rojos alimentan a aves y zorros."
+        },
+        {
+          "name": "Quillay",
+          "latinName": "Quillaja saponaria",
+          "origin": "Endémica de Chile",
+          "description": "Árbol de hojas duras y corteza rica en saponinas, usada tradicionalmente para lavar. Es muy resistente a la sequía."
+        },
+        {
+          "name": "Boldo",
+          "latinName": "Peumus boldus",
+          "origin": "Endémica de Chile",
+          "description": "Árbol aromático conocido por el uso medicinal de sus hojas. Crece en laderas y quebradas."
+        },
+        {
+          "name": "Maitén",
+          "latinName": "Maytenus boaria",
+          "origin": "Nativa",
+          "description": "Árbol de copa redonda y ramas colgantes. Sus hojas son muy apetecidas por el ganado, de ahí su nombre científico."
+        },
+        {
+          "name": "Litre",
+          "latinName": "Lithraea caustica",
+          "origin": "Endémica de Chile",
+          "description": "Árbol muy común en las laderas soleadas. Su contacto o su sombra pueden causar alergia en la piel a algunas personas."
+        },
+        {
+          "name": "Tevo o trevo",
+          "latinName": "Retanilla trinervia",
+          "origin": "Endémica de Chile",
+          "description": "Arbusto espinoso de laderas secas, con hojas pequeñas de tres nervios. Ayuda a retener el suelo."
+        },
+        {
+          "name": "Tralhuén",
+          "latinName": "Trevoa quinquenervia",
+          "origin": "Endémica de Chile",
+          "description": "Arbusto espinoso de ramas verdes, típico del matorral de la zona central."
+        },
+        {
+          "name": "Colliguay",
+          "latinName": "Colliguaja odorifera",
+          "origin": "Endémica de Chile",
+          "description": "Arbusto con látex lechoso. Sus frutos se abren con un chasquido y lanzan las semillas lejos."
+        },
+        {
+          "name": "Corontillo",
+          "latinName": "Escallonia pulverulenta",
+          "origin": "Endémica de Chile",
+          "description": "Arbusto o árbol pequeño con racimos de flores blancas, habitual en quebradas."
+        },
+        {
+          "name": "Ñipa o barraco",
+          "latinName": "Escallonia illinita",
+          "origin": "Nativa",
+          "description": "Arbusto de hojas brillantes y pegajosas, de olor fuerte. Crece en quebradas húmedas."
+        },
+        {
+          "name": "Huañil",
+          "latinName": "Proustia cuneifolia",
+          "origin": "Nativa",
+          "description": "Arbusto espinoso del matorral, de flores lilas en verano."
+        },
+        {
+          "name": "Espinillo o palhuén",
+          "latinName": "Adesmia sp.",
+          "origin": "Nativa",
+          "description": "Arbusto espinoso de flores amarillas, de la familia de las leguminosas. Hay varias especies parecidas.",
+          "note": "Confirmar especie con foto (probable Adesmia confusa o A. microphylla)."
+        },
+        {
+          "name": "Romerillo",
+          "latinName": "Baccharis linearis",
+          "origin": "Nativa",
+          "description": "Arbusto de hojas finas que coloniza suelos degradados y caminos. Es una de las primeras plantas en volver tras un incendio."
+        },
+        {
+          "name": "Chilca",
+          "latinName": "Baccharis salicifolia",
+          "origin": "Nativa",
+          "description": "Arbusto de orillas de esteros y quebradas con agua.",
+          "note": "Confirmar especie: varias plantas se llaman chilca."
+        },
+        {
+          "name": "Quilo",
+          "latinName": "Muehlenbeckia hastulata",
+          "origin": "Nativa",
+          "description": "Planta trepadora o arbustiva de frutos comestibles, que se apoya sobre otros arbustos."
+        },
+        {
+          "name": "Quintral",
+          "latinName": "Tristerix sp.",
+          "origin": "Nativa",
+          "description": "Planta semiparásita de flores rojas que crece sobre árboles y quiscos. Es clave para los picaflores."
+        },
+        {
+          "name": "Barba de viejo",
+          "latinName": "Por identificar",
+          "origin": "Nativa",
+          "description": "",
+          "publish": false,
+          "note": "Necesitamos una foto: el nombre se usa para varias plantas y líquenes."
+        }
+      ]
+    },
+    {
+      "id": "flora-hierbas",
+      "section": "Flora nativa",
+      "title": "Flores, hierbas, chaguales y cactus",
+      "tone": "emerald",
+      "items": [
+        {
+          "name": "Puya o chagual",
+          "latinName": "Puya berteroniana / Puya chilensis",
+          "origin": "Endémica de Chile",
+          "description": "Planta de rosetas espinosas con grandes espigas de flores. Su néctar alimenta a picaflores, aves y a la mariposa del chagual."
+        },
+        {
+          "name": "Chahualillo",
+          "latinName": "Puya coerulea",
+          "origin": "Endémica de Chile",
+          "description": "Puya más pequeña de flores azul oscuro. Crece en laderas rocosas."
+        },
+        {
+          "name": "Quisco",
+          "latinName": "Echinopsis chiloensis",
+          "origin": "Endémica de Chile",
+          "description": "Cactus columnar de grandes flores blancas. Puede vivir muchas décadas."
+        },
+        {
+          "name": "Flor de la perdiz",
+          "latinName": "Oxalis perdicaria",
+          "origin": "Nativa",
+          "description": "Pequeña flor amarilla de bulbo que en otoño e invierno tiñe de amarillo los cerros. Sus bulbos tienen sabor dulce."
+        },
+        {
+          "name": "Alstroemerias (mariposas, liutos)",
+          "latinName": "Alstroemeria spp.",
+          "origin": "Endémica de Chile",
+          "description": "Flores de primavera de colores vivos. Chile concentra la mayor diversidad del género."
+        },
+        {
+          "name": "Huilli",
+          "latinName": "Leucocoryne sp.",
+          "origin": "Endémica de Chile",
+          "description": "Planta de bulbo con flores blancas o lilas y olor suave. Florece a fines del invierno."
+        },
+        {
+          "name": "Soldadito o relicario",
+          "latinName": "Tropaeolum tricolor",
+          "origin": "Endémica de Chile",
+          "description": "Enredadera que brota de un tubérculo, con flores rojas, amarillas y negras. Florece de invierno a primavera y descansa bajo tierra en verano."
+        },
+        {
+          "name": "Añañuca de fuego",
+          "latinName": "Phycella cyrtanthoides",
+          "origin": "Endémica de Chile",
+          "description": "Planta de bulbo de la zona central, con flores rojo intenso. Florece tras las lluvias."
+        },
+        {
+          "name": "Ortiga caballuna",
+          "latinName": "Loasa tricolor",
+          "origin": "Nativa",
+          "description": "Hierba con pelos urticantes y flores amarillas. Hoy compite con el dedal de oro, una flor exótica.",
+          "note": "Confirmar especie con foto (probable Loasa tricolor)."
+        },
+        {
+          "name": "Trébol",
+          "latinName": "Por identificar",
+          "origin": "Nativa",
+          "description": "",
+          "publish": false,
+          "note": "¿Es un trébol de pradera (generalmente exótico) o una planta nativa con ese nombre? Necesitamos foto."
+        },
+        {
+          "name": "Ajicillo",
+          "latinName": "Por identificar",
+          "origin": "Nativa",
+          "description": "",
+          "publish": false,
+          "note": "Nombre usado para distintas plantas; necesitamos foto."
+        }
+      ]
+    },
+    {
+      "id": "fauna-mamiferos-aves",
+      "section": "Fauna nativa",
+      "title": "Mamíferos y aves",
+      "tone": "slate",
+      "items": [
+        {
+          "name": "Zorro culpeo",
+          "latinName": "Lycalopex culpaeus",
+          "origin": "Nativa",
+          "description": "El zorro más grande de Chile, más robusto que la chilla. Controla roedores y dispersa semillas."
+        },
+        {
+          "name": "Cóndor",
+          "latinName": "Vultur gryphus",
+          "origin": "Nativa",
+          "description": "Ave carroñera de gran tamaño. Planea sobre los cerros aprovechando las corrientes de aire.",
+          "conservation": "Vulnerable (UICN)"
+        },
+        {
+          "name": "Jote de cabeza roja",
+          "latinName": "Cathartes aura",
+          "origin": "Nativa",
+          "description": "Carroñero que encuentra alimento por el olfato. Limpia el campo de animales muertos."
+        },
+        {
+          "name": "Jote de cabeza negra",
+          "latinName": "Coragyps atratus",
+          "origin": "Nativa",
+          "description": "Carroñero que suele andar en grupos.",
+          "note": "Ustedes lo anotaron como 'cabeza blanca': confirmar si es este."
+        },
+        {
+          "name": "Águila chilena",
+          "latinName": "Geranoaetus melanoleucus",
+          "origin": "Nativa",
+          "description": "La rapaz más grande del cerro, de pecho blanco y espalda gris oscura."
+        },
+        {
+          "name": "Aguilucho común",
+          "latinName": "Geranoaetus polyosoma",
+          "origin": "Nativa",
+          "description": "Rapaz que caza roedores y reptiles en laderas abiertas."
+        },
+        {
+          "name": "Peuco",
+          "latinName": "Parabuteo unicinctus",
+          "origin": "Nativa",
+          "description": "Rapaz de patas amarillas y hombros rojizos. Caza aves y roedores."
+        },
+        {
+          "name": "Halcón perdiguero",
+          "latinName": "Falco femoralis",
+          "origin": "Nativa",
+          "description": "Halcón ágil de campos abiertos que caza aves en vuelo."
+        },
+        {
+          "name": "Cernícalo",
+          "latinName": "Falco sparverius",
+          "origin": "Nativa",
+          "description": "El halcón más pequeño de Chile. Se ve posado en postes y cables."
+        },
+        {
+          "name": "Tucúquere",
+          "latinName": "Bubo magellanicus",
+          "origin": "Nativa",
+          "description": "El búho más grande de la zona, con 'orejas' de plumas. Es nocturno."
+        },
+        {
+          "name": "Lechuza",
+          "latinName": "Tyto furcata",
+          "origin": "Nativa",
+          "description": "Ave nocturna de cara blanca. Gran controladora de ratones y ratas."
+        },
+        {
+          "name": "Pequén",
+          "latinName": "Athene cunicularia",
+          "origin": "Nativa",
+          "description": "Pequeño búho que vive en madrigueras y se deja ver de día."
+        },
+        {
+          "name": "Chuncho",
+          "latinName": "Glaucidium nana",
+          "origin": "Nativa",
+          "description": "El búho más pequeño de Chile. Caza aves e insectos."
+        },
+        {
+          "name": "Gallina ciega",
+          "latinName": "Systellura longirostris",
+          "origin": "Nativa",
+          "description": "Ave nocturna de plumaje mimético que se posa en el suelo y caza insectos al vuelo."
+        },
+        {
+          "name": "Picaflor gigante",
+          "latinName": "Patagona gigas",
+          "origin": "Nativa",
+          "description": "El picaflor más grande del mundo. Llega en primavera y visita chaguales y quintrales."
+        },
+        {
+          "name": "Picaflor chico",
+          "latinName": "Sephanoides sephaniodes",
+          "origin": "Nativa",
+          "description": "Picaflor pequeño de corona rojiza. Poliniza muchas flores nativas."
+        },
+        {
+          "name": "Turca",
+          "latinName": "Pteroptochos megapodius",
+          "origin": "Endémica de Chile",
+          "description": "Ave que corre entre los matorrales con la cola levantada. Su canto es típico de las laderas."
+        },
+        {
+          "name": "Tórtola",
+          "latinName": "Zenaida auriculata",
+          "origin": "Nativa",
+          "description": "Paloma silvestre muy común en el campo."
+        },
+        {
+          "name": "Zorzal",
+          "latinName": "Turdus falcklandii",
+          "origin": "Nativa",
+          "description": "Ave de pico amarillo que busca lombrices en el suelo. Dispersa semillas."
+        },
+        {
+          "name": "Diucón",
+          "latinName": "Pyrope pyrope",
+          "origin": "Nativa",
+          "description": "Ave gris de ojos rojos que caza insectos desde una percha."
+        },
+        {
+          "name": "Diuca",
+          "latinName": "Diuca diuca",
+          "origin": "Nativa",
+          "description": "Ave gris con garganta blanca. Su canto es de los primeros al amanecer."
+        },
+        {
+          "name": "Chincol",
+          "latinName": "Zonotrichia capensis",
+          "origin": "Nativa",
+          "description": "Pequeña ave de copete y collar rojizo, muy común."
+        },
+        {
+          "name": "Chercán",
+          "latinName": "Troglodytes aedon",
+          "origin": "Nativa",
+          "description": "Ave diminuta y muy activa, de canto fuerte."
+        },
+        {
+          "name": "Golondrina chilena",
+          "latinName": "Tachycineta leucopyga",
+          "origin": "Nativa",
+          "description": "Golondrina de espalda azul brillante. Caza insectos en vuelo."
+        },
+        {
+          "name": "Trile",
+          "latinName": "Agelasticus thilius",
+          "origin": "Nativa",
+          "description": "Ave negra con hombros amarillos que vive en juncales y humedales."
+        },
+        {
+          "name": "Mirlo",
+          "latinName": "Molothrus bonariensis",
+          "origin": "Nativa",
+          "description": "Ave negra brillante que pone sus huevos en nidos de otras aves."
+        }
+      ]
+    },
+    {
+      "id": "fauna-reptiles-anfibios",
+      "section": "Fauna nativa",
+      "title": "Reptiles y anfibios",
+      "tone": "slate",
+      "items": [
+        {
+          "name": "Iguana chilena",
+          "latinName": "Callopistes maculatus",
+          "origin": "Endémica de Chile",
+          "description": "El lagarto más grande de Chile central. Caza insectos, roedores y otras lagartijas.",
+          "conservation": "Vulnerable (Reglamento Ley de Caza)"
+        },
+        {
+          "name": "Lagarto chileno",
+          "latinName": "Liolaemus chiliensis",
+          "origin": "Nativa",
+          "description": "Lagarto grande y verdoso que se asolea en rocas y arbustos.",
+          "note": "Confirmar especie con foto."
+        },
+        {
+          "name": "Lagartijas",
+          "latinName": "Liolaemus spp.",
+          "origin": "Nativa",
+          "description": "Varias especies pequeñas que controlan insectos. Se asolean en piedras y troncos."
+        },
+        {
+          "name": "Culebra de cola corta",
+          "latinName": "Tachymenis chilensis",
+          "origin": "Nativa",
+          "description": "Culebra pequeña y tímida, de veneno débil. No representa peligro si no se manipula."
+        },
+        {
+          "name": "Sapo de rulo",
+          "latinName": "Rhinella arunco",
+          "origin": "Endémica de Chile",
+          "description": "Sapo grande de piel granulosa que vive en esteros y pozas. Su nombre coincide con nuestro cerro.",
+          "conservation": "Casi amenazado (UICN)"
+        },
+        {
+          "name": "Rana chilena",
+          "latinName": "Calyptocephalella gayi",
+          "origin": "Endémica de Chile",
+          "description": "La rana más grande de Chile, considerada un fósil viviente. Depende de esteros y tranques limpios.",
+          "conservation": "Vulnerable"
+        }
+      ]
+    },
+    {
+      "id": "fauna-invertebrados",
+      "section": "Fauna nativa",
+      "title": "Insectos y arañas",
+      "tone": "amber",
+      "items": [
+        {
+          "name": "Araña pollito",
+          "latinName": "Grammostola spp. / Euathlus spp.",
+          "origin": "Nativa",
+          "description": "Araña grande y peluda, tranquila e inofensiva para las personas. Vive en cuevas en el suelo."
+        },
+        {
+          "name": "Avispa cazatarántulas",
+          "latinName": "Pepsis limbata",
+          "origin": "Nativa",
+          "description": "Avispa grande, azul oscuro con alas anaranjadas. Paraliza arañas pollito para alimentar a sus larvas.",
+          "note": "En el campo también se le llama 'matacaballo'."
+        },
+        {
+          "name": "Madre de la culebra",
+          "latinName": "Acanthinodera cumingii",
+          "origin": "Endémica de Chile",
+          "description": "El escarabajo más grande de Chile. La hembra es negra y no vuela; el macho es café y peludo. Sus larvas viven en madera muerta.",
+          "conservation": "Vulnerable",
+          "note": "Ojo: 'madre de la culebra' es este escarabajo, no la avispa cazatarántulas."
+        },
+        {
+          "name": "Hadita",
+          "latinName": "Sphictostethus gravesii",
+          "origin": "Nativa",
+          "description": "Avispa cazadora de arañas, de color dorado. Pese al nombre, no es una flor sino un insecto.",
+          "note": "Ustedes la anotaron en flora: confirmar si se refieren a esta avispa."
+        },
+        {
+          "name": "Cigarras",
+          "latinName": "Tettigades spp.",
+          "origin": "Nativa",
+          "description": "Su canto marca las tardes de verano. Sus ninfas viven años bajo tierra."
+        },
+        {
+          "name": "Abejas nativas",
+          "latinName": "Colletes, Centris, Corynura y otras",
+          "origin": "Nativa",
+          "description": "Chile tiene más de 400 especies de abejas nativas, la mayoría solitarias. Son polinizadoras clave del bosque esclerófilo."
+        },
+        {
+          "name": "Avispas nativas",
+          "latinName": "Varios géneros",
+          "origin": "Nativa",
+          "description": "Avispas solitarias que controlan otros insectos. No forman colonias agresivas como la chaqueta amarilla."
+        }
+      ]
+    },
+    {
+      "id": "exoticas-flora",
+      "section": "Especies exóticas",
+      "title": "Flora exótica",
+      "tone": "rose",
+      "items": [
+        {
+          "name": "Zarzamora",
+          "latinName": "Rubus ulmifolius",
+          "origin": "Introducida",
+          "description": "Arbusto europeo muy invasor que cubre quebradas y desplaza a la vegetación nativa."
+        },
+        {
+          "name": "Dedal de oro",
+          "latinName": "Eschscholzia californica",
+          "origin": "Introducida",
+          "description": "Flor naranja originaria de California, llegada a fines del siglo XIX. Se expandió por los cerros y desplaza a flores nativas."
+        },
+        {
+          "name": "Peumo alemán",
+          "latinName": "Crataegus monogyna",
+          "origin": "Introducida",
+          "description": "Arbusto espinoso europeo de frutos rojos que se dispersa con las aves."
+        }
+      ]
+    },
+    {
+      "id": "exoticas-fauna",
+      "section": "Especies exóticas",
+      "title": "Fauna exótica",
+      "tone": "rose",
+      "items": [
+        {
+          "name": "Conejo",
+          "latinName": "Oryctolagus cuniculus",
+          "origin": "Introducida",
+          "description": "Se come los brotes y plántulas nativas e impide que el bosque se regenere."
+        },
+        {
+          "name": "Liebre",
+          "latinName": "Lepus europaeus",
+          "origin": "Introducida",
+          "description": "Al igual que el conejo, consume brotes y compite con la fauna nativa."
+        },
+        {
+          "name": "Cabras",
+          "latinName": "Capra hircus",
+          "origin": "Introducida",
+          "description": "Ramonean arbustos y árboles jóvenes. En exceso, dejan el suelo desnudo y expuesto a la erosión."
+        },
+        {
+          "name": "Chaqueta amarilla",
+          "latinName": "Vespula germanica",
+          "origin": "Introducida",
+          "description": "Avispa europea agresiva que depreda insectos nativos y forma grandes colonias."
+        },
+        {
+          "name": "Abejorro europeo",
+          "latinName": "Bombus terrestris",
+          "origin": "Introducida",
+          "description": "Introducido en 1997 para polinizar cultivos. Su expansión coincidió con la fuerte disminución del abejorro nativo."
+        },
+        {
+          "name": "Abejorro de la madera",
+          "latinName": "Xylocopa augusti",
+          "origin": "Introducida",
+          "description": "Abeja carpintera grande registrada por primera vez en Chile central entre 2012 y 2013."
+        },
+        {
+          "name": "Perros de libre deambulación",
+          "latinName": "Canis familiaris",
+          "origin": "Introducida",
+          "description": "Persiguen y matan fauna silvestre como zorros, aves de suelo y reptiles."
+        },
+        {
+          "name": "Vacas y caballos",
+          "latinName": "Bos taurus / Equus caballus",
+          "origin": "Introducida",
+          "description": "Su crianza es parte de la tradición del cerro. Con una carga moderada conviven con el bosque; el sobrepastoreo impide la regeneración de árboles nativos."
+        }
+      ]
+    }
+  ],
+  "sitios": {
+    "title": "Sitios con historia",
+    "subtitle": "Lugares del cerro que guardan memoria e identidad local.",
+    "publish": false,
+    "items": [
+      {
+        "name": "Pisada de la Mula",
+        "description": ""
+      },
+      {
+        "name": "Cementerio El Cólera",
+        "description": ""
+      },
+      {
+        "name": "Virgen de los Rayos",
+        "description": ""
+      },
+      {
+        "name": "Placetas",
+        "description": ""
+      }
+    ]
+  },
+  "amenazas": {
+    "title": "Peligros que enfrenta el cerro",
+    "subtitle": "Las principales amenazas para el bosque esclerófilo y la fauna que depende de él.",
+    "items": [
+      {
+        "name": "Incendios",
+        "description": "Casi todos los incendios forestales en Chile son causados por personas. El fuego destruye en horas vegetación que tarda décadas en recuperarse, y deja el suelo expuesto a la erosión y a las especies invasoras."
+      },
+      {
+        "name": "Deforestación",
+        "description": "La tala de espinos, quillayes, litres y peumos para leña o para despejar terrenos fragmenta el bosque, seca las quebradas y deja sin refugio a la fauna."
+      },
+      {
+        "name": "Urbanización y loteos",
+        "description": "Parcelas, caminos, cercos y construcciones dividen el territorio, cortan los corredores de fauna y aumentan la demanda de agua, la basura y el riesgo de incendios."
+      },
+      {
+        "name": "Motos y vehículos fuera de camino",
+        "description": "Abren huellas que se transforman en zanjas con la lluvia, compactan el suelo, destruyen plantas y bulbos y espantan a la fauna."
+      },
+      {
+        "name": "Especies exóticas",
+        "description": "Conejos, liebres y cabras se comen los brotes nativos e impiden que el bosque se regenere. Zarzamora, dedal de oro y chaqueta amarilla desplazan a especies nativas."
+      }
+    ]
+  }
+}

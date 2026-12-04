@@ -8,8 +8,32 @@ export default function DonarPage() {
       <SectionTitle
         eyebrow="Apoya la causa"
         title="Donar a PRECERULO"
-        subtitle="Tu aporte económico nos permite continuar trabajando por la protección de los cerros de El Rulo, Millahue y Chillehue. Cada donación contribuye directamente a nuestras actividades de educación, organización y defensa del territorio."
+        subtitle="Hoy una de nuestras principales necesidades es financiar la defensa judicial del cerro. Tu aporte voluntario, por pequeño que parezca, nos permite seguir protegiendo los cerros de El Rulo, Millahue y Chillehue. No hay monto mínimo ni obligación: valoramos cualquier gesto de apoyo."
       />
+
+      {/* Prioridad actual */}
+      <section className="space-y-4 rounded-2xl border border-amber-200 bg-amber-50/80 p-6 dark:border-amber-900 dark:bg-amber-950/40 sm:p-8">
+        <span className="text-xs font-semibold uppercase tracking-[0.2em] text-amber-700 dark:text-amber-300">
+          Prioridad actual
+        </span>
+        <h2 className="text-2xl font-semibold text-amber-950 dark:text-amber-50">
+          Defensa judicial del cerro
+        </h2>
+        <p className="max-w-3xl text-sm leading-6 text-amber-900/90 dark:text-amber-50/90 sm:text-base">
+          Nuestra organización enfrenta procesos judiciales relacionados con la defensa del cerro.
+          Hemos debido contratar a una abogada que nos represente y asesore, lo que implica gastos
+          permanentes. Los fondos reunidos se destinan a:
+        </p>
+        <ul className="grid gap-2 text-sm text-amber-950 dark:text-amber-50 sm:grid-cols-2">
+          <li>• Honorarios y servicios profesionales de nuestra abogada.</li>
+          <li>• Gastos asociados a los procesos judiciales.</li>
+          <li>• Asesorías y gestiones para respaldar nuestra defensa.</li>
+          <li>• Otros gastos de actividades y labores de conservación.</li>
+        </ul>
+        <Button href="/el-cerro-es-de-todos" variant="secondary" size="sm">
+          Conoce la campaña “El cerro es de todos”
+        </Button>
+      </section>
 
       {/* Por qué donar */}
       <section className="space-y-6">
@@ -104,8 +128,8 @@ export default function DonarPage() {
             </div>
             <h3 className="font-semibold text-amber-950 dark:text-amber-50">Asesoría legal</h3>
             <p className="leading-6 text-amber-900/90 dark:text-amber-50/90">
-              Apoyo jurídico para defender el territorio frente a amenazas de loteo y proyectos que
-              afecten el cerro.
+              Honorarios de nuestra abogada y gastos de los procesos judiciales que enfrentamos en
+              defensa del cerro. Es hoy nuestra principal necesidad.
             </p>
           </article>
         </div>
@@ -131,8 +155,8 @@ export default function DonarPage() {
           <div className="rounded-2xl border border-slate-200 bg-surface/90 p-6 shadow-sm dark:border-slate-800 dark:bg-surface/40">
             <h3 className="mb-3 text-lg font-semibold">Eventos y actividades</h3>
             <p className="mb-4 text-sm leading-6 text-muted-foreground">
-              Participa en nuestras actividades de recaudación: ferias, caminatas y eventos
-              comunitarios donde puedes hacer tu aporte.
+              Participa en nuestras actividades de recaudación: bingos, rifas, colectas, domaduras
+              y nuestra fiesta bailable a beneficio del 3 de febrero.
             </p>
             <Button href="/participa" variant="secondary" size="sm">
               Ver actividades
@@ -147,10 +171,10 @@ export default function DonarPage() {
           Transparencia
         </h2>
         <p className="text-sm leading-6 text-emerald-900/90 dark:text-emerald-50/90">
-          PRECERULO es una ONG sin fines de lucro comprometida con la transparencia. Todas las
-          donaciones se destinan exclusivamente a actividades relacionadas con la protección del
-          cerro y no generan beneficios económicos individuales. Si deseas información sobre el uso
-          de los recursos, contáctanos.
+          PRECERULO es una ONG sin fines de lucro. Todas las donaciones se destinan exclusivamente a
+          la defensa y protección del cerro y no generan beneficios económicos individuales.
+          Asumimos públicamente el compromiso de informar y dar cuenta de los gastos en que
+          vayamos incurriendo. La confianza se construye con hechos y con cuentas claras.
         </p>
       </section>
 

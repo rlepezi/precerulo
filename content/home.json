@@ -65,7 +65,7 @@
   },
   "risk": {
     "title": "Qué está en riesgo",
-    "body": "En los últimos años, el cerro de El Rulo, Millahue y Chillehue ha enfrentado un aumento en proyectos de loteo y construcción que fragmentan el territorio, presionan los ecosistemas y reducen los espacios comunitarios. Como ONG, buscamos dialogar y visibilizar otras formas de habitar el cerro, poniendo al centro el bien común, la protección del agua y el respeto por la historia local."
+    "body": "El cerro de El Rulo, Millahue y Chillehue enfrenta intereses particulares sobre sus terrenos y un aumento de proyectos de loteo y construcción que fragmentan el territorio, presionan los ecosistemas y reducen los espacios comunitarios. Si se transforma en parcelas, viviendas y cercos privados, podrían perderse senderos, zonas de pastoreo, lugares de encuentro familiar y hábitat de flora y fauna nativa. Hoy, además, nuestra organización enfrenta procesos judiciales para defender su futuro."
   },
   "help": {
     "title": "Cómo puedes ayudar",
@@ -77,7 +77,7 @@
       },
       {
         "title": "Dona",
-        "description": "Aporta recursos para materiales, estudios y acciones de educación ambiental.",
+        "description": "Tu aporte voluntario financia la defensa judicial del cerro y nuestras acciones de conservación.",
         "href": "/donar"
       },
       {
@@ -123,7 +123,13 @@
         "category": "flora"
       }
     ]
+  },
+  "campaign": {
+    "eyebrow": "Campaña comunitaria",
+    "title": "El cerro es de todos",
+    "body": "Hoy enfrentamos procesos judiciales para defender el carácter natural y comunitario del cerro. Esta defensa necesita de toda la comunidad: infórmate, participa y apoya.",
+    "cta": "Conoce la campaña",
+    "href": "/el-cerro-es-de-todos",
+    "event": "Fiesta bailable a beneficio · 3 de febrero"
   }
 }
-
-

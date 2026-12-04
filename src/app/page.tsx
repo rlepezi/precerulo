@@ -93,6 +93,29 @@ export default async function Home() {
         </div>
       </section>
 
+      {/* Campaña */}
+      <section className="flex flex-col gap-5 rounded-3xl bg-emerald-800 p-6 text-white shadow-sm sm:flex-row sm:items-center sm:justify-between sm:p-8">
+        <div className="space-y-2">
+          <span className="text-xs font-semibold uppercase tracking-[0.2em] text-emerald-200">
+            {home.campaign.eyebrow}
+          </span>
+          <h2 className="text-2xl font-bold uppercase tracking-tight sm:text-3xl">
+            {home.campaign.title}
+          </h2>
+          <p className="max-w-2xl text-sm leading-6 text-emerald-50/90 sm:text-base">
+            {home.campaign.body}
+          </p>
+          <p className="inline-block rounded-full bg-amber-400 px-3 py-1 text-xs font-semibold text-amber-950">
+            {home.campaign.event}
+          </p>
+        </div>
+        <div className="shrink-0">
+          <Button href={home.campaign.href} size="lg" variant="secondary">
+            {home.campaign.cta}
+          </Button>
+        </div>
+      </section>
+
       {/* About */}
       <section className="space-y-6">
         <SectionTitle title={home.about.title} subtitle={home.about.body} />

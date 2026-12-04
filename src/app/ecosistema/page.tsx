@@ -2,6 +2,7 @@ import fs from "fs";
 import path from "path";
 import { SectionTitle } from "@/components/SectionTitle";
 import { ImageGallery } from "@/components/ImageGallery";
+import { BiodiversidadCatalogo } from "@/components/BiodiversidadCatalogo";
 
 type EcosistemaContent = typeof import("../../../content/ecosistema.json");
 
@@ -165,6 +166,8 @@ export default async function EcosistemaPage() {
           </div>
         </section>
       )}
+
+      <BiodiversidadCatalogo />
     </div>
   );
 }

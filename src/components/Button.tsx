@@ -49,8 +49,8 @@ export function Button(props: ButtonProps) {
 
   const classes = clsx(
     "inline-flex items-center justify-center rounded-full font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-emerald-500 ring-offset-surface",
-    variantClasses[variant],
-    sizeClasses[size],
+    variantClasses[variant as Variant],
+    sizeClasses[size as Size],
     className
   );
 

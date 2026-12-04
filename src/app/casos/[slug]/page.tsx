@@ -1,11 +1,16 @@
 import { notFound } from "next/navigation";
-import { getMarkdownBySlug } from "@/lib/md";
+import { getMarkdownBySlug, getCasosSlugs } from "@/lib/md";
 
 type Params = {
   params: Promise<{
     slug: string;
   }>;
 };
+
+export async function generateStaticParams() {
+  const slugs = await getCasosSlugs();
+  return slugs.map((slug) => ({ slug }));
+}
 
 export default async function CasoDetailPage({ params }: Params) {
   const { slug } = await params;

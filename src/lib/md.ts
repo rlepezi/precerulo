@@ -79,5 +79,12 @@ export async function getAllPosts(): Promise<Post[]> {
     });
 }
 
+export async function getCasosSlugs(): Promise<string[]> {
+  const casosDir = path.join(contentDir, "casos");
+  if (!fs.existsSync(casosDir)) return [];
+  const files = fs.readdirSync(casosDir).filter((f) => f.endsWith(".md"));
+  return files.map((f) => f.replace(/\.mdx?$/, ""));
+}
+
 
 

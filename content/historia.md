@@ -75,11 +75,14 @@ Cada uno contiene historias de trabajo, tránsito, rituales familiares y vida co
 
 El cerro ha sido, y sigue siendo, escenario de múltiples prácticas rurales:
 
-- Cabalgatas familiares.  
-- Búsqueda de agua en nacientes.  
+- Cabalgatas.  
+- Eventos religiosos.  
+- Caminatas familiares.  
+- Picnic en fechas patrias.  
 - Rutas de arrieros y agricultores.  
 - Caminos de visita entre vecinos.  
-- Recolección de hierbas medicinales.  
+- Trekking.  
+- Mountain Bike.  
 - Juegos y exploraciones de la niñez campesina.  
 
 Más que un lugar físico, el cerro siempre fue entendido como **un territorio común**, compartido y cuidado por todos.

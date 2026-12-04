@@ -16,6 +16,7 @@
 # next.js
 /.next/
 /out/
+precerulo-php-installable.zip
 
 # production
 /build
@@ -39,3 +40,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# artefactos locales del instalable PHP
+/srcPreceruloWeb.zip
+/precerulo-php-installable/

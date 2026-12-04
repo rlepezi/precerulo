@@ -124,11 +124,14 @@ export default async function HistoriaPage() {
           </p>
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {[
-              "Cabalgatas familiares",
-              "Búsqueda de agua en nacientes",
+              "Cabalgatas",
+              "Eventos religiosos",
+              "Caminatas familiares",
+              "Picnic en fechas patrias",
               "Rutas de arrieros y agricultores",
               "Caminos de visita entre vecinos",
-              "Recolección de hierbas medicinales",
+              "Trekking",
+              "Mountain Bike",
               "Juegos y exploraciones de la niñez campesina"
             ].map((actividad) => (
               <div key={actividad} className="flex items-center gap-2 rounded-lg bg-white/50 px-3 py-2 text-sm font-medium text-amber-950 dark:bg-amber-950/60 dark:text-amber-50">

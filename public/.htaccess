@@ -1,0 +1,18 @@
+# PRECERULO — sitio estático para Apache (servidor PHP)
+# Copiado automáticamente a la raíz del export con next build.
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+</IfModule>
+
+# Usar 404.html de Next.js para errores 404
+ErrorDocument 404 /404.html
+
+# Charset UTF-8
+AddDefaultCharset UTF-8
+
+# Opcional: compresión si mod_deflate está disponible
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css application/javascript application/json
+</IfModule>

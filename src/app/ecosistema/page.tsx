@@ -111,11 +111,6 @@ export default async function EcosistemaPage() {
               <p className="text-xs font-medium uppercase tracking-[0.18em] text-emerald-700/90 dark:text-emerald-300/90">
                 {item.status}
               </p>
-              {item.images && item.images.length > 0 && (
-                <div className="mt-4">
-                  <ImageGallery images={item.images} />
-                </div>
-              )}
             </article>
           ))}
         </div>
@@ -154,11 +149,6 @@ export default async function EcosistemaPage() {
                 <p className="text-xs font-medium uppercase tracking-[0.18em] text-amber-800/80 dark:text-amber-200/80">
                   {item.status}
                 </p>
-                {item.images && item.images.length > 0 && (
-                  <div className="mt-4">
-                    <ImageGallery images={item.images} />
-                  </div>
-                )}
               </article>
             ))}
           </div>

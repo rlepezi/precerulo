@@ -1,6 +1,7 @@
  "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { ThemeToggle } from "./ThemeToggle";
 
@@ -17,7 +18,13 @@ const navLinks = [
 ];
 
 export function Navbar() {
+  const pathname = usePathname();
   const [open, setOpen] = useState(false);
+
+  function isActive(href: string): boolean {
+    if (href === "/") return pathname === "/";
+    return pathname === href || pathname.startsWith(href + "/");
+  }
 
   return (
     <header className="sticky top-0 z-40 border-b border-emerald-100 bg-linear-to-b from-emerald-50/90 via-white/90 to-white/90 backdrop-blur dark:border-emerald-900/60 dark:from-emerald-950/90 dark:via-surface/90 dark:to-surface/90">
@@ -91,15 +98,23 @@ export function Navbar() {
         </div>
 
         <div className="hidden items-center gap-6 text-sm font-medium sm:flex">
-          {navLinks.map((link) => (
-            <Link
-              key={link.href}
-              href={link.href}
-              className="text-xs font-medium text-slate-600 transition-colors hover:text-emerald-700 dark:text-slate-300 dark:hover:text-emerald-300 lg:text-sm"
-            >
-              {link.label}
-            </Link>
-          ))}
+          {navLinks.map((link) => {
+            const active = isActive(link.href);
+            return (
+              <Link
+                key={link.href}
+                href={link.href}
+                aria-current={active ? "page" : undefined}
+                className={
+                  active
+                    ? "rounded-full bg-emerald-100/70 px-3 py-1 text-xs font-medium text-emerald-800 transition-colors dark:bg-emerald-900/40 dark:text-emerald-200 lg:text-sm"
+                    : "text-xs font-medium text-slate-600 transition-colors hover:text-emerald-700 dark:text-slate-300 dark:hover:text-emerald-300 lg:text-sm"
+                }
+              >
+                {link.label}
+              </Link>
+            );
+          })}
           <ThemeToggle />
         </div>
       </nav>
@@ -107,16 +122,24 @@ export function Navbar() {
       {open && (
         <div className="border-t border-emerald-100 bg-white/95 px-4 pb-4 pt-2 text-sm shadow-md backdrop-blur dark:border-emerald-900/60 dark:bg-surface/98 sm:hidden">
           <div className="flex flex-col gap-2">
-            {navLinks.map((link) => (
-              <Link
-                key={link.href}
-                href={link.href}
-                className="rounded-lg px-2 py-1.5 text-sm font-medium text-slate-600 transition-colors hover:bg-emerald-50 hover:text-emerald-800 dark:text-slate-300 dark:hover:bg-emerald-900/50 dark:hover:text-emerald-50"
-                onClick={() => setOpen(false)}
-              >
-                {link.label}
-              </Link>
-            ))}
+            {navLinks.map((link) => {
+              const active = isActive(link.href);
+              return (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  aria-current={active ? "page" : undefined}
+                  className={
+                    active
+                      ? "rounded-lg bg-emerald-100 px-2 py-1.5 text-sm font-medium text-emerald-900 dark:bg-emerald-900/50 dark:text-emerald-50"
+                      : "rounded-lg px-2 py-1.5 text-sm font-medium text-slate-600 transition-colors hover:bg-emerald-50 hover:text-emerald-800 dark:text-slate-300 dark:hover:bg-emerald-900/50 dark:hover:text-emerald-50"
+                  }
+                  onClick={() => setOpen(false)}
+                >
+                  {link.label}
+                </Link>
+              );
+            })}
           </div>
         </div>
       )}

@@ -92,6 +92,13 @@
       }
     ]
   },
+"live": {
+    "isActive": false,
+    "title": "Sorteo en vivo",
+    "subtitle": "Sigue en directo la actividad de sorteo de bonos.",
+    "embedId": "https://www.facebook.com/PRECERULO/videos/XXXXXXXXXXXXXXX/"
+  },
+
   "gallery": {
     "title": "Un cerro vivo en imágenes",
     "images": [
@@ -114,27 +121,6 @@
         "src": "/images/flora-quillay.jpg",
         "alt": "Detalle de hojas de quillay en el bosque esclerófilo",
         "category": "flora"
-      }
-    ]
-  },
-  "stats": {
-    "title": "Cifras que nos mueven",
-    "items": [
-      {
-        "label": "Hectáreas en torno al cerro",
-        "value": "500+"
-      },
-      {
-        "label": "Especies nativas registradas",
-        "value": "80+"
-      },
-      {
-        "label": "Personas organizadas",
-        "value": "120+"
-      },
-      {
-        "label": "Años de historia comunitaria",
-        "value": "50+"
       }
     ]
   }

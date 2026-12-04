@@ -16,6 +16,43 @@ export default async function Home() {
 
   return (
     <div className="space-y-16 pb-10 pt-4 sm:space-y-20 sm:pb-16 sm:pt-6">
+      {/* Live event banner (solo aparece si home.live.isActive === true) */}
+      {home.live?.isActive && (
+        <section className="space-y-4">
+          <div className="flex items-center gap-2">
+            <span className="relative flex h-2.5 w-2.5">
+              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-red-400 opacity-75" />
+              <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-red-500" />
+            </span>
+            <span className="text-xs font-semibold uppercase tracking-[0.2em] text-red-600 dark:text-red-400">
+              En vivo ahora
+            </span>
+          </div>
+          <SectionTitle
+            eyebrow="Transmisión especial"
+            title={home.live.title}
+            subtitle={home.live.subtitle}
+            align="left"
+          />
+          <div className="overflow-hidden rounded-2xl border border-emerald-100 bg-black shadow-sm dark:border-emerald-900">
+            <div className="aspect-video w-full">
+              <iframe
+              src={`https://www.facebook.com/plugins/video.php?href=${encodeURIComponent(
+              home.live.embedId
+              )}&show_text=false&autoplay=false`}
+              title={home.live.title}
+              className="h-full w-full"
+                style={{ border: "none", overflow: "hidden" }}
+                scrolling="no"
+                frameBorder="0"
+                allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+                allowFullScreen
+              />
+            </div>
+          </div>
+        </section>
+      )}
+
       {/* Hero */}
       <section className="grid gap-10 md:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] md:items-center">
         <div className="space-y-6">
@@ -57,50 +94,25 @@ export default async function Home() {
       </section>
 
       {/* About */}
-      <section className="grid gap-10 md:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)] md:items-start">
-        <div className="space-y-6">
-          <SectionTitle title={home.about.title} subtitle={home.about.body} />
-          <div className="grid gap-6 rounded-2xl border border-emerald-100 bg-emerald-50/50 p-6 text-sm text-emerald-950 dark:border-emerald-900 dark:bg-emerald-950/40 dark:text-emerald-50 sm:grid-cols-2 sm:text-base">
-            <div>
-              <h3 className="mb-2 text-sm font-semibold uppercase tracking-[0.18em] text-emerald-700 dark:text-emerald-300">
-                Misión
-              </h3>
-              <p className="text-sm leading-6 text-emerald-900/90 dark:text-emerald-50/90">
-                {home.about.mission}
-              </p>
-            </div>
-            <div>
-              <h3 className="mb-2 text-sm font-semibold uppercase tracking-[0.18em] text-emerald-700 dark:text-emerald-300">
-                Visión
-              </h3>
-              <p className="text-sm leading-6 text-emerald-900/90 dark:text-emerald-50/90">
-                {home.about.vision}
-              </p>
-            </div>
+      <section className="space-y-6">
+        <SectionTitle title={home.about.title} subtitle={home.about.body} />
+        <div className="grid gap-6 rounded-2xl border border-emerald-100 bg-emerald-50/50 p-6 text-sm text-emerald-950 dark:border-emerald-900 dark:bg-emerald-950/40 dark:text-emerald-50 sm:grid-cols-2 sm:text-base">
+          <div>
+            <h3 className="mb-2 text-sm font-semibold uppercase tracking-[0.18em] text-emerald-700 dark:text-emerald-300">
+              Misión
+            </h3>
+            <p className="text-sm leading-6 text-emerald-900/90 dark:text-emerald-50/90">
+              {home.about.mission}
+            </p>
           </div>
-        </div>
-
-        <div className="space-y-4 rounded-2xl border border-emerald-100/70 bg-surface/80 p-6 shadow-sm backdrop-blur-sm dark:border-emerald-900/80 dark:bg-surface/40">
-          <SectionTitle
-            eyebrow="Cifras que nos mueven"
-            title={home.stats.title}
-            align="left"
-          />
-          <dl className="grid grid-cols-2 gap-4 text-sm sm:grid-cols-2">
-            {home.stats.items.map((item) => (
-              <div
-                key={item.label}
-                className="rounded-xl border border-emerald-100/80 bg-emerald-50/70 px-4 py-3 text-emerald-950 dark:border-emerald-900/70 dark:bg-emerald-950/30 dark:text-emerald-50"
-              >
-                <dt className="text-xs font-medium uppercase tracking-[0.16em] text-emerald-800/80 dark:text-emerald-200/80">
-                  {item.label}
-                </dt>
-                <dd className="mt-1 text-xl font-semibold tracking-tight">
-                  {item.value}
-                </dd>
-              </div>
-            ))}
-          </dl>
+          <div>
+            <h3 className="mb-2 text-sm font-semibold uppercase tracking-[0.18em] text-emerald-700 dark:text-emerald-300">
+              Visión
+            </h3>
+            <p className="text-sm leading-6 text-emerald-900/90 dark:text-emerald-50/90">
+              {home.about.vision}
+            </p>
+          </div>
         </div>
       </section>
 

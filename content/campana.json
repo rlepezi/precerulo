@@ -1,0 +1,139 @@
+{
+  "slogan": "El cerro es de todos",
+  "intro": {
+    "eyebrow": "Campaña comunitaria",
+    "title": "El cerro es de todos",
+    "subtitle": "Una causa que nos involucra como comunidad",
+    "body": [
+      "Vecinas y vecinos de Coinco: queremos compartir una realidad que nos preocupa y que creemos que todos deberían conocer.",
+      "Desde hace años, nuestra organización trabaja por proteger y conservar el cerro, un espacio natural que ha sido parte de la historia, las tradiciones y la vida cotidiana de nuestra comuna.",
+      "Este lugar no es solamente un paisaje. Es un espacio donde las familias se reúnen, donde los niños conocen la naturaleza, donde los deportistas encuentran caminos para caminar y andar en bicicleta, y donde muchos criadores llevan sus animales a pastorear y encuentran resguardo en ciertas épocas del año. Es también el hogar de una importante diversidad de flora y fauna nativa que merece ser protegida."
+    ],
+    "highlight": "Hoy este espacio enfrenta una situación que podría cambiar su futuro para siempre."
+  },
+  "situation": {
+    "title": "¿Qué está pasando con nuestro cerro?",
+    "body": [
+      "Actualmente, nuestra organización enfrenta una serie de procesos judiciales relacionados con la defensa del cerro y la protección de su carácter comunitario y natural.",
+      "El conflicto surge a raíz de intereses particulares sobre terrenos del sector y de situaciones que han generado preocupación respecto del acceso, el uso y el futuro de este espacio. Entre los antecedentes que estamos revisando hay diferencias en la superficie de terrenos que aparecen en distintos documentos, y que requieren ser aclaradas.",
+      "Integrantes de nuestra organización también han enfrentado situaciones de conflicto durante visitas al cerro y acciones judiciales dirigidas contra sus representantes. Todo esto ha significado un importante desgaste humano, económico y emocional para quienes han decidido defender este espacio."
+    ],
+    "note": "No buscamos generar enfrentamientos entre vecinos. Queremos que la comunidad conozca los antecedentes y comprenda por qué consideramos necesario defender el futuro del cerro."
+  },
+  "loss": {
+    "title": "¿Qué podríamos perder si no lo protegemos?",
+    "intro": "Imaginemos que el cerro deja de ser un espacio de encuentro y se transforma en un sector de parcelas, viviendas, caminos y cercos privados.",
+    "items": [
+      {
+        "title": "Los criadores de animales",
+        "description": "Podrían perder espacios que históricamente han usado para pastorear y resguardar a sus animales en ciertas épocas del año."
+      },
+      {
+        "title": "Los deportistas",
+        "description": "Podrían ver restringido el acceso a los caminos y senderos que hoy usan para caminar, correr y andar en bicicleta."
+      },
+      {
+        "title": "Las familias",
+        "description": "Podrían perder uno de los pocos lugares naturales donde compartir, pasear y disfrutar al aire libre."
+      },
+      {
+        "title": "Los niños y jóvenes",
+        "description": "Podrían crecer sin la posibilidad de conocer y disfrutar libremente de este entorno natural."
+      },
+      {
+        "title": "La flora y fauna",
+        "description": "Podrían verse afectadas por construcciones, apertura de caminos, intervención de la vegetación y presencia humana permanente."
+      },
+      {
+        "title": "El agua y los servicios",
+        "description": "Una urbanización traería nuevas demandas de agua, electricidad, caminos y retiro de residuos, aumentando la presión sobre el entorno."
+      }
+    ],
+    "closing": "No queremos que el último gran espacio natural de estas características que nos queda en la comuna termine convertido en una población más."
+  },
+  "work": {
+    "title": "¿Qué hace nuestra ONG y por qué es importante?",
+    "body": [
+      "Sabemos que hay vecinos que valoran nuestro trabajo y otros que quizás no conocen lo que hacemos o tienen dudas sobre la organización. Por eso queremos explicarlo.",
+      "Nuestra ONG ha asumido la responsabilidad de trabajar por la protección del cerro, promover su cuidado y defender los espacios que permiten que la comunidad siga disfrutando de este entorno.",
+      "Los bingos, rifas, colectas, domaduras y otras actividades comunitarias tienen un propósito: reunir recursos para continuar esta labor. Detrás de cada una hay personas que dedican tiempo, trabajo y recursos propios a esta causa.",
+      "Hoy, una de nuestras principales necesidades es financiar la defensa judicial del cerro. Hemos debido contratar a una abogada que nos represente y asesore en los procesos que enfrentamos, lo que implica gastos permanentes difíciles de solventar para una organización comunitaria."
+    ],
+    "highlight": "Defender el cerro también cuesta dinero, y esos recursos salen del esfuerzo de quienes creemos que vale la pena protegerlo."
+  },
+  "funds": {
+    "title": "¿En qué se utilizan los recursos que reunimos?",
+    "items": [
+      "Honorarios y servicios profesionales de nuestra abogada.",
+      "Gastos asociados a los procesos judiciales.",
+      "Asesorías y gestiones necesarias para respaldar nuestra defensa.",
+      "Otros gastos propios de las actividades y labores de conservación de la organización."
+    ],
+    "commitment": "Asumimos públicamente el compromiso de informar y dar cuenta de los gastos en que vayamos incurriendo, con transparencia sobre el uso de las donaciones y los fondos recaudados. La confianza se construye con hechos y con cuentas claras."
+  },
+  "costs": {
+    "show": false,
+    "title": "¿Cuánto cuesta defender nuestro cerro?",
+    "updated": "",
+    "items": [
+      { "label": "Honorarios profesionales", "value": "" },
+      { "label": "Otros gastos judiciales", "value": "" },
+      { "label": "Total recaudado", "value": "" },
+      { "label": "Total pagado", "value": "" }
+    ],
+    "footer": "Cada aporte cuenta. Cada peso nos ayuda a continuar."
+  },
+  "community": {
+    "title": "Esta causa necesita de toda la comunidad",
+    "body": [
+      "Esta lucha no es de una sola persona, de un grupo de dirigentes ni solamente de quienes integran nuestra ONG. Es una causa que involucra a toda la comunidad.",
+      "Si perdemos este espacio, las consecuencias no serán solo para quienes lo visitan hoy. También las sufrirán quienes todavía no han nacido: nuestros hijos, nietos y las futuras generaciones tienen derecho a conocer y disfrutar un entorno natural como este.",
+      "Nuestra organización no avala ni forma parte de acuerdos particulares, ventas de terrenos o compromisos asumidos por terceros. Lamentamos profundamente que familias que han invertido sus ahorros buscando un lugar para descansar puedan verse involucradas en situaciones de conflicto o incertidumbre. Nuestra preocupación es la protección del cerro y su futuro, no generar problemas entre vecinos."
+    ]
+  },
+  "help": {
+    "title": "¿Cómo puedes ayudarnos?",
+    "items": [
+      {
+        "title": "Haz una donación voluntaria",
+        "description": "Cualquier aporte, por pequeño que parezca, nos ayuda a seguir financiando esta defensa. No hay monto mínimo ni obligación: valoramos cualquier gesto de apoyo.",
+        "cta": "Cómo donar",
+        "href": "/donar"
+      },
+      {
+        "title": "Participa en las actividades",
+        "description": "Bingos, rifas, colectas, domaduras y encuentros comunitarios. Tu presencia también suma.",
+        "cta": "Ver cómo participar",
+        "href": "/participa"
+      },
+      {
+        "title": "Comparte esta información",
+        "description": "Cuéntales a tus vecinos, familiares y amigos por qué es importante proteger nuestro patrimonio natural.",
+        "cta": "Síguenos en Instagram",
+        "href": "https://instagram.com/precerulo"
+      }
+    ]
+  },
+  "event": {
+    "show": true,
+    "eyebrow": "¡Nos volvemos a encontrar!",
+    "title": "Fiesta bailable a beneficio de la defensa del cerro",
+    "description": "Una jornada para reunir a la comunidad, compartir en familia y seguir recaudando fondos para esta causa. Habrá venta de alimentos, música en vivo y un espacio para demostrar que cuando una comunidad se une puede conseguir grandes cosas.",
+    "date": "3 de febrero",
+    "place": "",
+    "time": "",
+    "pending": "Por confirmar",
+    "invite": "¡Invita a tu familia, amigos y vecinos!"
+  },
+  "reflection": {
+    "title": "Una última reflexión",
+    "body": [
+      "Quizás no todos compartimos las mismas opiniones, quizás no todos conocemos los detalles de lo que está ocurriendo y quizás algunos todavía tienen dudas sobre nuestra labor. Lo entendemos.",
+      "Pero creemos que en algo podemos estar de acuerdo: nadie quiere que sus hijos y nietos hereden una comuna con menos naturaleza, menos espacios de encuentro y menos lugares donde disfrutar libremente de su entorno.",
+      "El cerro es parte de nuestra historia, de nuestras tradiciones y de nuestra identidad como comunidad. Queremos poder decirles a nuestros hijos que hicimos todo lo que estuvo a nuestro alcance para protegerlo.",
+      "Gracias a cada persona que ha colaborado, que ha participado en nuestras actividades y que sigue creyendo que esta causa vale la pena."
+    ],
+    "closing": "La defensa del cerro no puede depender solamente de una ONG. Necesitamos una comunidad informada, comprometida y unida.",
+    "signature": "ONG PRECERULO · Por la protección de nuestro patrimonio natural y comunitario."
+  }
+}

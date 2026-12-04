@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     template: "%s · PRECERULO",
   },
   description: siteDescription,
-  metadataBase: new URL("https://PRECERULO.example.org"),
+  metadataBase: new URL("https://precerulo.cl"),
   icons: {
     icon: [
       { url: "/logo/icon.png", sizes: "32x32", type: "image/png" },

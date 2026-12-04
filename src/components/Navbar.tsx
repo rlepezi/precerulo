@@ -6,6 +6,7 @@ import { ThemeToggle } from "./ThemeToggle";
 
 const navLinks = [
   { href: "/", label: "Inicio" },
+  { href: "/el-cerro-es-de-todos", label: "Campaña" },
   { href: "/historia", label: "Historia" },
   { href: "/ecosistema", label: "Ecosistema" },
   { href: "/casos", label: "Casos inspiradores" },

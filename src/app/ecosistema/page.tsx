@@ -1,6 +1,7 @@
 import fs from "fs";
 import path from "path";
 import { SectionTitle } from "@/components/SectionTitle";
+import { ImageGallery } from "@/components/ImageGallery";
 
 type EcosistemaContent = typeof import("../../../content/ecosistema.json");
 

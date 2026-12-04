@@ -2,7 +2,7 @@
 
 const fs = require("fs");
 const path = require("path");
-const { execSync } = require("child_process");
+const { execSync, execFileSync } = require("child_process");
 
 const root = path.resolve(__dirname, "..");
 const outDir = path.join(root, "out");
@@ -40,13 +40,21 @@ console.log(zipOnly ? "Creando ZIP desde carpeta out/...\n" : "\nCreando ZIP ins
 
 const isWindows = process.platform === "win32";
 
+if (fs.existsSync(zipPath)) fs.rmSync(zipPath);
+
 if (isWindows) {
-  const src = path.join(outDir, "*").replace(/\\/g, "/");
-  const dst = zipPath.replace(/\\/g, "/");
-  execSync(
-    `powershell -NoProfile -Command "Compress-Archive -Path '${src}' -DestinationPath '${dst}' -Force"`,
-    { stdio: "inherit", cwd: root, shell: true }
-  );
+  // Se usa el tar.exe de Windows (bsdtar) en vez de Compress-Archive:
+  // Compress-Archive guarda las rutas con "\" y al descomprimir en un servidor
+  // Linux (cPanel) las carpetas se rompen. bsdtar usa "/" e incluye .htaccess.
+  const winTar = path.join(process.env.SystemRoot || "C:\\Windows", "System32", "tar.exe");
+  if (!fs.existsSync(winTar)) {
+    console.error("Error: no se encontró " + winTar + " (requiere Windows 10 o superior).");
+    process.exit(1);
+  }
+  const entries = fs.readdirSync(outDir);
+  execFileSync(winTar, ["-a", "-c", "-f", zipPath, "-C", outDir, ...entries], {
+    stdio: "inherit",
+  });
 } else {
   execSync(`zip -r "${zipPath}" .`, { stdio: "inherit", cwd: outDir });
 }

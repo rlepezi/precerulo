@@ -1,9 +1,29 @@
 # PRECERULO — sitio estático para Apache (servidor PHP)
 # Copiado automáticamente a la raíz del export con next build.
+#
+# El export de Next.js genera cada página como archivo .html (p. ej. donar.html)
+# junto a una carpeta del mismo nombre (donar/) con datos internos.
+# Estas reglas hacen que /donar y /donar/ entreguen donar.html.
+
+DirectoryIndex index.html
+
+# Evita que Apache redirija /donar -> /donar/ por existir la carpeta donar/
+<IfModule mod_dir.c>
+  DirectorySlash Off
+</IfModule>
 
 <IfModule mod_rewrite.c>
   RewriteEngine On
   RewriteBase /
+
+  # /donar/ -> /donar (redirección permanente, sin barra final)
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteCond %{REQUEST_FILENAME}.html -f
+  RewriteRule ^(.+)/$ /$1 [R=301,L]
+
+  # /donar -> donar.html (si existe ese archivo)
+  RewriteCond %{REQUEST_FILENAME}.html -f
+  RewriteRule ^(.+)$ $1.html [L]
 </IfModule>
 
 # Usar 404.html de Next.js para errores 404
@@ -14,5 +34,16 @@ AddDefaultCharset UTF-8
 
 # Opcional: compresión si mod_deflate está disponible
 <IfModule mod_deflate.c>
-  AddOutputFilterByType DEFLATE text/html text/plain text/css application/javascript application/json
+  AddOutputFilterByType DEFLATE text/html text/plain text/css application/javascript application/json image/svg+xml
+</IfModule>
+
+# Caché: los archivos de _next/static llevan hash en el nombre (se pueden cachear
+# un año); el HTML no se cachea para que los cambios se vean al volver a subir.
+<IfModule mod_headers.c>
+  <FilesMatch "\.(js|css|woff2?)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
 </IfModule>

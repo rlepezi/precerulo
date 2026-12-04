@@ -156,7 +156,7 @@ export default function DonarPage() {
             <h3 className="mb-3 text-lg font-semibold">Eventos y actividades</h3>
             <p className="mb-4 text-sm leading-6 text-muted-foreground">
               Participa en nuestras actividades de recaudación: bingos, rifas, colectas, domaduras
-              y nuestra fiesta bailable a beneficio del 3 de febrero.
+              y nuestra fiesta bailable a beneficio del 6 de febrero.
             </p>
             <Button href="/participa" variant="secondary" size="sm">
               Ver actividades

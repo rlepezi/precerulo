@@ -1,6 +1,6 @@
 ---
 title: "El cerro es de todos: lanzamos campaña comunitaria"
-description: "Recorremos los hogares de Coinco para informar sobre la defensa judicial del cerro, explicar en qué usamos los recursos e invitar a la fiesta bailable a beneficio del 3 de febrero."
+description: "Recorremos los hogares de Coinco para informar sobre la defensa judicial del cerro, explicar en qué usamos los recursos e invitar a la fiesta bailable a beneficio del 6 de febrero."
 date: "2026-12-03"
 tags:
   - "campaña"
@@ -22,6 +22,6 @@ Nos comprometemos a **dar cuenta públicamente de los gastos** y del uso de las 
 
 ## Fiesta bailable a beneficio
 
-El **3 de febrero** nos volvemos a encontrar en una fiesta bailable a beneficio de la defensa del cerro, con venta de alimentos y música en vivo. Pronto confirmaremos lugar y horario.
+El **6 de febrero** nos volvemos a encontrar en una fiesta bailable a beneficio de la defensa del cerro, con venta de alimentos y música en vivo. Pronto confirmaremos lugar y horario.
 
 [Lee la campaña completa](/el-cerro-es-de-todos) · [Cómo donar](/donar)

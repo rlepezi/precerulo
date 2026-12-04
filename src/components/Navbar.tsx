@@ -8,13 +8,14 @@ import { ThemeToggle } from "./ThemeToggle";
 const navLinks = [
   { href: "/", label: "Inicio" },
   { href: "/el-cerro-es-de-todos", label: "Campaña" },
-  { href: "/historia", label: "Historia" },
+  // Ocultos del menú por ahora (las páginas siguen existiendo). Descomentar para mostrarlos.
+  // { href: "/historia", label: "Historia" },
   { href: "/ecosistema", label: "Ecosistema" },
-  { href: "/casos", label: "Casos inspiradores" },
-  { href: "/blog", label: "Noticias" },
+  // { href: "/casos", label: "Casos inspiradores" },
+  // { href: "/blog", label: "Noticias" },
   { href: "/participa", label: "Participa" },
   { href: "/donar", label: "Donar" },
-  { href: "/galeria", label: "Galería" },
+  // { href: "/galeria", label: "Galería" },
   { href: "/contacto", label: "Contacto" },
 ];
 
